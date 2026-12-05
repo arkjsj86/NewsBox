@@ -7,479 +7,479 @@
   "title": "Hot Issue",
   "updatedLabel": "Google Trends KR",
   "description": "Google Trends KR 실시간 이슈를 3시간마다 정각에 다시 불러옵니다.",
-  "lastUpdatedAt": "2026-12-04T20:23:25.904Z",
+  "lastUpdatedAt": "2026-12-05T02:45:59.153Z",
   "rankingLimit": 10,
   "historyRetentionHours": 48,
   "itemCount": 10,
   "items": [
     {
-      "id": "359d6d438ee31fac",
-      "issueKey": "정찰위성",
-      "issueTitle": "정찰위성",
-      "trendTitle": "정찰위성",
+      "id": "dbc7de22fe151f4a",
+      "issueKey": "상생",
+      "issueTitle": "상생",
+      "trendTitle": "단체교섭",
+      "approxTraffic": "100+",
+      "trafficScore": 100,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "포스코 노사, 5개월 만에 단체교섭 마무리…\"상생·화합으로 철강위기 돌파\"",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612025356i",
+          "publishedAt": "2026-12-05T01:40:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "포스코 ‘기본급 2.6% 인상’ 협상 타결",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261202/135132958/2",
+          "publishedAt": "2026-12-05T01:40:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "[기자수첩] 포스코 노사, 갈등 넘어 상생의 길로… 위기 극복 위한 '아름다운 동행'에 박수를!",
+          "source": "폴리뉴스 Polinews",
+          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749847",
+          "publishedAt": "2026-12-05T01:40:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "포스코 노사, 5개월 만에 단체교섭 마무리…\"상생·화합으로 철강위기 돌파\"",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/202612025356i",
+        "publishedAt": "2026-12-05T01:40:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T01:40:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "상생",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612025356i",
+      "rank": 1
+    },
+    {
+      "id": "3ca1f4cbf299caa8",
+      "issueKey": "이란",
+      "issueTitle": "이란",
+      "trendTitle": "이란",
+      "approxTraffic": "1000+",
+      "trafficScore": 1000,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "호르무즈 근처서 美 F-16 추락.. \"이란 미사일에 격추됐을 수도\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/international/international_general/2026/12/05/KLAXAHGL5FH6PHA4HKRSQOP6RQ/",
+          "publishedAt": "2026-12-05T01:30:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "미 F-16 전투기, 이란 인근 호르무즈 해협서 추락…조종사는 무인정으로 구조",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612050828001",
+          "publishedAt": "2026-12-05T01:30:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "미 언론 \"F-16, 이란에 격추 가능성\"‥트럼프 \"격추여부 몰라\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/6871148_36925.html",
+          "publishedAt": "2026-12-05T01:30:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "호르무즈 근처서 美 F-16 추락.. \"이란 미사일에 격추됐을 수도\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/international/international_general/2026/12/05/KLAXAHGL5FH6PHA4HKRSQOP6RQ/",
+        "publishedAt": "2026-12-05T01:30:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T01:30:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "이란",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/international/international_general/2026/12/05/KLAXAHGL5FH6PHA4HKRSQOP6RQ/",
+      "rank": 2
+    },
+    {
+      "id": "69b94ef282571a2a",
+      "issueKey": "학교 폭력",
+      "issueTitle": "학교 폭력",
+      "trendTitle": "학교 폭력",
+      "approxTraffic": "100+",
+      "trafficScore": 100,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원체계 강화",
+          "source": "뉴스타운",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724576",
+          "publishedAt": "2026-12-05T01:30:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원 성과 공유",
+          "source": "일간투데이",
+          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=808585",
+          "publishedAt": "2026-12-05T01:30:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "인천시교육청, 학교폭력 피해학생 31명 심리치유 지원",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772285",
+          "publishedAt": "2026-12-05T01:30:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "학교 폭력",
+        "source": "뉴스타운",
+        "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724576",
+        "publishedAt": "2026-12-05T01:30:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T01:30:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "학교 폭력",
+      "source": "뉴스타운",
+      "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724576",
+      "rank": 3
+    },
+    {
+      "id": "fff1c2578b966e9e",
+      "issueKey": "코드 쿤스트",
+      "issueTitle": "코드 쿤스트",
+      "trendTitle": "코드 쿤스트",
       "approxTraffic": "200+",
       "trafficScore": 200,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "[단독] 군 정찰위성 소생 또 ‘실패’…“내년 4월 보상 청구”한다지만",
+          "title": "코드 쿤스트, 오늘 정규 6집 ‘프랭크스타’…BTS 정국 피처링",
           "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8730589",
-          "publishedAt": "2026-12-04T18:50:00.000Z",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8729059",
+          "publishedAt": "2026-12-05T01:20:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "[단독] 군 정찰위성 가동 또 ‘실패’…내년 4월 보상 일정 나왔다",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8730367",
-          "publishedAt": "2026-12-04T18:50:00.000Z",
+          "title": "기안84 \"마감 닥치면 창작 욕구 폭발\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261205_0003896954",
+          "publishedAt": "2026-12-05T01:20:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "한화시스템, 3천350억원 규모 초소형 SAR 군집위성 개발 계약",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261204061900003",
-          "publishedAt": "2026-12-04T18:50:00.000Z",
+          "title": "코드 쿤스트, 배우 김고은 지원사격도 받았다…비주얼 아트워크 공개",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/music/6377071",
+          "publishedAt": "2026-12-05T01:20:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "[단독] 군 정찰위성 소생 또 ‘실패’…“내년 4월 보상 청구”한다지만",
+        "title": "코드 쿤스트, 오늘 정규 6집 ‘프랭크스타’…BTS 정국 피처링",
         "source": "KBS 뉴스",
-        "url": "https://news.kbs.co.kr/news/view.do?ncd=8730589",
-        "publishedAt": "2026-12-04T18:50:00.000Z",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8729059",
+        "publishedAt": "2026-12-05T01:20:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-04T18:50:00.000Z",
-      "firstSeenAt": "2026-12-04T20:23:25.904Z",
-      "lastSeenAt": "2026-12-04T20:23:25.904Z",
-      "title": "정찰위성",
+      "publishedAt": "2026-12-05T01:20:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "코드 쿤스트",
       "source": "KBS 뉴스",
-      "url": "https://news.kbs.co.kr/news/view.do?ncd=8730589",
-      "rank": 1
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8729059",
+      "rank": 4
     },
     {
-      "id": "4e4e174b837b0982",
-      "issueKey": "경기 프리뷰",
-      "issueTitle": "경기 프리뷰",
-      "trendTitle": "경기 프리뷰",
+      "id": "5b316532439b3f5a",
+      "issueKey": "땅집고",
+      "issueTitle": "땅집고",
+      "trendTitle": "땅집고",
       "approxTraffic": "2000+",
       "trafficScore": 2000,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "경기 프리뷰: 바이에른 뮌헨 vs 파더보른, 12월 5일 새벽 2시 30분: 역경을 극복하고 승리를 거머쥐다.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-bayern-munich-vs-paderborn-2h30-ngay-5-12-vuot-kho-don-niem-vui",
-          "publishedAt": "2026-12-04T18:40:00.000Z",
+          "title": "현금 2550억으로 강남 애플 건물 사들인 '20대 자매' 정체 보니…",
+          "source": "땅집고",
+          "url": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402572.html",
+          "publishedAt": "2026-12-05T01:00:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "황희찬에게 1-8 대굴욕 선사한 파더보른, 콤파니도 경계한다...\"조직적이고 언제든 위협할 수 있는 팀...반드시 승리하고파\"",
-          "source": "인터풋볼",
-          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=699936",
-          "publishedAt": "2026-12-04T18:40:00.000Z",
+          "title": "[초점] 유정현 넥슨 총수 두 딸 김정민·김정윤 소유 회사, ‘애플 강남’ 빌딩 2550억 전액 현금 매입 By 알파경제 alphabiz",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2199044",
+          "publishedAt": "2026-12-05T01:00:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "바이에른 뮌헨 vs SC 파더보른 07 예측: 선두 자리를 노릴 수 있는 기회.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-bayern-munchen-vs-sc-paderborn-07-co-hoi-bam-duoi-ngoi-dau",
-          "publishedAt": "2026-12-04T18:40:00.000Z",
+          "title": "넥슨 계열 와이즈키즈, 강남 역삼동 토지·건물 2550억원에 취득",
+          "source": "디지털투데이",
+          "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=719365",
+          "publishedAt": "2026-12-05T01:00:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "경기 프리뷰: 바이에른 뮌헨 vs 파더보른, 12월 5일 새벽 2시 30분: 역경을 극복하고 승리를 거머쥐다.",
-        "source": "Vietnam.vn",
-        "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-bayern-munich-vs-paderborn-2h30-ngay-5-12-vuot-kho-don-niem-vui",
-        "publishedAt": "2026-12-04T18:40:00.000Z",
+        "title": "땅집고",
+        "source": "땅집고",
+        "url": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402572.html",
+        "publishedAt": "2026-12-05T01:00:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-04T18:40:00.000Z",
-      "firstSeenAt": "2026-12-04T20:23:25.904Z",
-      "lastSeenAt": "2026-12-04T20:23:25.904Z",
-      "title": "경기 프리뷰",
-      "source": "Vietnam.vn",
-      "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-bayern-munich-vs-paderborn-2h30-ngay-5-12-vuot-kho-don-niem-vui",
-      "rank": 2
+      "publishedAt": "2026-12-05T01:00:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "땅집고",
+      "source": "땅집고",
+      "url": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402572.html",
+      "rank": 5
     },
     {
-      "id": "b611f5d34d097821",
-      "issueKey": "철도망",
-      "issueTitle": "철도망",
-      "trendTitle": "철도망",
-      "approxTraffic": "500+",
-      "trafficScore": 500,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "제2의 동탄은 어디? GTX-D·E·F 담긴 ‘5차 철도망’ 발표",
-          "source": "네이버페이 머니스토리",
-          "url": "https://story.pay.naver.com/content/4145_3_C1",
-          "publishedAt": "2026-12-04T18:40:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "서울 지하철 2호선 김포까지 연장…6호선 남양주·위례선 하남 연장",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261204_0003896448",
-          "publishedAt": "2026-12-04T18:40:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "‘인천~서울 30분대 연결’… 2035년까지 GTX-D·E 등 철도망 확충",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/regional/2026/12/04/ML36OBSDNNBMLKU64RQX5MK5CI/",
-          "publishedAt": "2026-12-04T18:40:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "제2의 동탄은 어디? GTX-D·E·F 담긴 ‘5차 철도망’ 발표",
-        "source": "네이버페이 머니스토리",
-        "url": "https://story.pay.naver.com/content/4145_3_C1",
-        "publishedAt": "2026-12-04T18:40:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-04T18:40:00.000Z",
-      "firstSeenAt": "2026-12-04T20:23:25.904Z",
-      "lastSeenAt": "2026-12-04T20:23:25.904Z",
-      "title": "철도망",
-      "source": "네이버페이 머니스토리",
-      "url": "https://story.pay.naver.com/content/4145_3_C1",
-      "rank": 3
-    },
-    {
-      "id": "bf2d549314ceea0a",
-      "issueKey": "전북현대",
-      "issueTitle": "전북현대",
-      "trendTitle": "전북현대",
+      "id": "f227d7e44af7c90a",
+      "issueKey": "정동영",
+      "issueTitle": "정동영",
+      "trendTitle": "정동영",
       "approxTraffic": "100+",
       "trafficScore": 100,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "'손끝으로 빚어낸 세상' 전북현대, 전북맹아학교 미술전시회 '도마뱀이 된 코끼리' 후원",
+          "title": "강경화 주미대사, 안보라인 교체에 “미국, 긍정적 모멘텀 기대 분위기”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612041824001",
+          "publishedAt": "2026-12-05T01:00:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "강경화 \"美, 외교안보라인 개편에 새 활력 기대…북미대화 가능성 여전\"",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/04/202612041410773032O",
-          "publishedAt": "2026-12-04T18:40:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "코끼리는 왜 도마뱀이 됐을까...시각장애 학생들이 표현한 세상",
-          "source": "https://www.ppss.kr/",
-          "url": "https://www.ppss.kr/news/articleView.html?idxno=322885",
-          "publishedAt": "2026-12-04T18:40:00.000Z",
+          "url": "https://www.mt.co.kr/politics/2026/12/04/2026120417484870154",
+          "publishedAt": "2026-12-05T01:00:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "전북현대가 후원한 전북맹아학교 100명·140점 전시, 따뜻한 울림",
-          "source": "스페셜타임스",
-          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494180",
-          "publishedAt": "2026-12-04T18:40:00.000Z",
+          "title": "기자간담회하는 강경화 주미대사",
+          "source": "뉴시스",
+          "url": "https://mobile.newsis.com/photo/NISI20261204_0021556228",
+          "publishedAt": "2026-12-05T01:00:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "'손끝으로 빚어낸 세상' 전북현대, 전북맹아학교 미술전시회 '도마뱀이 된 코끼리' 후원",
-        "source": "머니투데이",
-        "url": "https://www.mt.co.kr/sports/2026/12/04/202612041410773032O",
-        "publishedAt": "2026-12-04T18:40:00.000Z",
+        "title": "정동영",
+        "source": "경향신문",
+        "url": "https://www.khan.co.kr/article/202612041824001",
+        "publishedAt": "2026-12-05T01:00:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-04T18:40:00.000Z",
-      "firstSeenAt": "2026-12-04T20:23:25.904Z",
-      "lastSeenAt": "2026-12-04T20:23:25.904Z",
-      "title": "전북현대",
-      "source": "머니투데이",
-      "url": "https://www.mt.co.kr/sports/2026/12/04/202612041410773032O",
-      "rank": 4
-    },
-    {
-      "id": "03613b53f74f936d",
-      "issueKey": "알나스르 대 알콰디시야흐",
-      "issueTitle": "알나스르 대 알콰디시야흐",
-      "trendTitle": "알나스르 대 알콰디시야흐",
-      "approxTraffic": "500+",
-      "trafficScore": 500,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "Al Nassr vs Al Qadsiah: Saudi Pro League stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cq772zrzm68yt",
-          "publishedAt": "2026-12-04T17:30:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "Video: Another step towards 1,000 as Ronaldo ends Eastern Province curse and celebrates with the Saudi ardah",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/video-another-step-towards-1-000-as-ronaldo-ends-eastern-province-curse-and-celebrates-with-the-saudi-ardah/bltf2c1f03ca42d7bee",
-          "publishedAt": "2026-12-04T17:30:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "Cristiano Ronaldo delivers as Al-Nassr beat Saudi Pro League title rivals",
-          "source": "The Independent",
-          "url": "https://www.the-independent.com/bulletin/sport/al-nassr-vs-al-qadsiah-cristiano-ronaldo-b3097113.html",
-          "publishedAt": "2026-12-04T17:30:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "알나스르 대 알콰디시야흐",
-        "source": "BBC",
-        "url": "https://www.bbc.com/sport/football/live/cq772zrzm68yt",
-        "publishedAt": "2026-12-04T17:30:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-04T17:30:00.000Z",
-      "firstSeenAt": "2026-12-04T20:23:25.904Z",
-      "lastSeenAt": "2026-12-04T20:23:25.904Z",
-      "title": "알나스르 대 알콰디시야흐",
-      "source": "BBC",
-      "url": "https://www.bbc.com/sport/football/live/cq772zrzm68yt",
-      "rank": 5
-    },
-    {
-      "id": "b9094508edb5d803",
-      "issueKey": "안성훈",
-      "issueTitle": "안성훈",
-      "trendTitle": "안성훈",
-      "approxTraffic": "500+",
-      "trafficScore": 500,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "‘미스터트롯2’ 진 안성훈, 티엠이그룹과 전속계약...진해성과 ‘투맨쇼’ 선보여",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/enter_general/2026/12/04/EHGD6WJ3ZZHUNHU3KA43LFPAWU/",
-          "publishedAt": "2026-12-04T17:10:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "안성훈, 티엠이그룹과 전속계약…한솥밥 진해성과 콘서트까지 연다",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/music/6375994",
-          "publishedAt": "2026-12-04T17:10:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "안성훈, 김용빈·진해성과 한솥밥",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11636249",
-          "publishedAt": "2026-12-04T17:10:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "‘미스터트롯2’ 진 안성훈, 티엠이그룹과 전속계약...진해성과 ‘투맨쇼’ 선보여",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/entertainments/enter_general/2026/12/04/EHGD6WJ3ZZHUNHU3KA43LFPAWU/",
-        "publishedAt": "2026-12-04T17:10:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-04T17:10:00.000Z",
-      "firstSeenAt": "2026-12-04T20:23:25.904Z",
-      "lastSeenAt": "2026-12-04T20:23:25.904Z",
-      "title": "안성훈",
-      "source": "조선일보",
-      "url": "https://www.chosun.com/entertainments/enter_general/2026/12/04/EHGD6WJ3ZZHUNHU3KA43LFPAWU/",
+      "publishedAt": "2026-12-05T01:00:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "정동영",
+      "source": "경향신문",
+      "url": "https://www.khan.co.kr/article/202612041824001",
       "rank": 6
     },
     {
-      "id": "74ac833e10de8710",
-      "issueKey": "노인 돌봄",
-      "issueTitle": "노인 돌봄",
-      "trendTitle": "노인 돌봄",
+      "id": "eebbc0f1f59bddcb",
+      "issueKey": "이혜영",
+      "issueTitle": "이혜영",
+      "trendTitle": "이혜영",
       "approxTraffic": "200+",
       "trafficScore": 200,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "호찌민시, 5,700㎡ 부지에 주간 노인 돌봄센터 설립 추진",
-          "source": "씬짜오베트남",
-          "url": "https://chaovietnam.co.kr/196274/",
-          "publishedAt": "2026-12-04T17:00:00.000Z",
+          "title": "\"오늘 돈 한 푼 안 쓴다더니\"…이혜영, 명품 VIP룸서 즉석 '2천만 원' 플렉스 ('못말려')",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/03/MQ2TOYLGMM2DGZRQG5RDONJUGE/",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "고령화 사회에 \"대처\"할 수 있는 장기 요양 시스템 구축.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/xay-dung-he-thong-cham-soc-dai-han-de-doi-mat-voi-gia-hoa-dan-so",
-          "publishedAt": "2026-12-04T17:00:00.000Z",
+          "title": "“돈 한 푼 안 쓸 것”이라더니…이혜영, 루이비통 VIP룸서 ‘2000만 원’ 즉석 플렉스",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612031953003",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "고령층 자원을 활용한 발전 기회 창출 (최종 논문)",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/kinh-te-bac-mo-huong-phat-trien-tu-nguon-luc-nguoi-cao-tuoi-bai-cuoi",
-          "publishedAt": "2026-12-04T17:00:00.000Z",
+          "title": "'재혼' 이혜영, 루이비통 VIP룸서 '자산가 남편♥' 언급 \"사주길 잘했다 생각할 것\"",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/entertainment/2026-12-04/202612040100026760001694",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "호찌민시, 5,700㎡ 부지에 주간 노인 돌봄센터 설립 추진",
-        "source": "씬짜오베트남",
-        "url": "https://chaovietnam.co.kr/196274/",
-        "publishedAt": "2026-12-04T17:00:00.000Z",
+        "title": "\"오늘 돈 한 푼 안 쓴다더니\"…이혜영, 명품 VIP룸서 즉석 '2천만 원' 플렉스 ('못말려')",
+        "source": "Chosunbiz",
+        "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/03/MQ2TOYLGMM2DGZRQG5RDONJUGE/",
+        "publishedAt": "2026-12-05T00:40:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-04T17:00:00.000Z",
-      "firstSeenAt": "2026-12-04T20:23:25.904Z",
-      "lastSeenAt": "2026-12-04T20:23:25.904Z",
-      "title": "노인 돌봄",
-      "source": "씬짜오베트남",
-      "url": "https://chaovietnam.co.kr/196274/",
+      "publishedAt": "2026-12-05T00:40:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "이혜영",
+      "source": "Chosunbiz",
+      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/03/MQ2TOYLGMM2DGZRQG5RDONJUGE/",
       "rank": 7
     },
     {
-      "id": "a30cf2375dbfb5c4",
-      "issueKey": "박관천",
-      "issueTitle": "박관천",
-      "trendTitle": "박관천",
-      "approxTraffic": "500+",
-      "trafficScore": 500,
+      "id": "0f850e0b862360b5",
+      "issueKey": "영공",
+      "issueTitle": "영공",
+      "trendTitle": "영공",
+      "approxTraffic": "200+",
+      "trafficScore": 200,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "[단독] 국감 뒤 항의…‘처신 논란’ 박관천 靑경호처 정책관 사표",
-          "source": "중앙일보",
-          "url": "https://www.joongang.co.kr/article/25484750",
-          "publishedAt": "2026-12-04T15:50:00.000Z",
+          "title": "안전지대 사라진 유럽...폴란드 주장에 발끈한 크렘린궁 [자막뉴스]",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0134_202612040856421584",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "[단독] 現 경호처 실세, 尹정부 횡령 수사 책임자 면담 논란",
-          "source": "노컷뉴스",
-          "url": "https://www.nocutnews.co.kr/news/6616923",
-          "publishedAt": "2026-12-04T15:50:00.000Z",
+          "title": "\"美국무 '러, 평화 협상에 진지하지 않아'…트럼프와 엇박자\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204005800071",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "‘정윤회 문건’ 박관천 경호처 정책관 사직서 제출",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/politics/bluehouse/1290625.html",
-          "publishedAt": "2026-12-04T15:50:00.000Z",
+          "title": "인접국까지 넘어온 러 미사일 피해…나토, ‘선제적 격추’ 놓고 의견 분분",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612032049015",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "[단독] 국감 뒤 항의…‘처신 논란’ 박관천 靑경호처 정책관 사표",
-        "source": "중앙일보",
-        "url": "https://www.joongang.co.kr/article/25484750",
-        "publishedAt": "2026-12-04T15:50:00.000Z",
+        "title": "영공",
+        "source": "YTN",
+        "url": "https://www.ytn.co.kr/_ln/0134_202612040856421584",
+        "publishedAt": "2026-12-05T00:40:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-04T15:50:00.000Z",
-      "firstSeenAt": "2026-12-04T20:23:25.904Z",
-      "lastSeenAt": "2026-12-04T20:23:25.904Z",
-      "title": "박관천",
-      "source": "중앙일보",
-      "url": "https://www.joongang.co.kr/article/25484750",
+      "publishedAt": "2026-12-05T00:40:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "영공",
+      "source": "YTN",
+      "url": "https://www.ytn.co.kr/_ln/0134_202612040856421584",
       "rank": 8
     },
     {
-      "id": "eda89b981fba2a6f",
-      "issueKey": "전공의",
-      "issueTitle": "전공의",
-      "trendTitle": "전공의",
-      "approxTraffic": "500+",
-      "trafficScore": 500,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "빅5 전공의 모집 성적표…가톨릭 지원율 1위, 삼성서울 미달과 최소",
-          "source": "MEDI:GATE NEWS",
-          "url": "https://www.medigatenews.com/news/866731859",
-          "publishedAt": "2026-12-04T15:50:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "레지던트 지원율 100% 넘었지만 지방병원 ‘줄미달’",
-          "source": "데일리메디",
-          "url": "https://www.dailymedi.com/news/news_view.php?wr_id=943379",
-          "publishedAt": "2026-12-04T15:50:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "대구 2027년 상반기 전공의 지원율 68.0%…필수의료과 여전히 미달",
-          "source": "매일신문",
-          "url": "https://www.imaeil.com/page/view/2026120418481075460",
-          "publishedAt": "2026-12-04T15:50:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "빅5 전공의 모집 성적표…가톨릭 지원율 1위, 삼성서울 미달과 최소",
-        "source": "MEDI:GATE NEWS",
-        "url": "https://www.medigatenews.com/news/866731859",
-        "publishedAt": "2026-12-04T15:50:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-04T15:50:00.000Z",
-      "firstSeenAt": "2026-12-04T20:23:25.904Z",
-      "lastSeenAt": "2026-12-04T20:23:25.904Z",
-      "title": "전공의",
-      "source": "MEDI:GATE NEWS",
-      "url": "https://www.medigatenews.com/news/866731859",
-      "rank": 9
-    },
-    {
-      "id": "d09a9b481a7df297",
-      "issueKey": "장나라",
-      "issueTitle": "장나라",
-      "trendTitle": "재혼",
+      "id": "d9cf4e7b0372c058",
+      "issueKey": "킨텍스",
+      "issueTitle": "킨텍스",
+      "trendTitle": "킨텍스",
       "approxTraffic": "100+",
       "trafficScore": 100,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "'굿파트너2' 장나라, 대상 받고 대표 되더니 레벨업",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120407007259063",
-          "publishedAt": "2026-12-04T15:10:00.000Z",
+          "title": "국내 최대 애니메이션·게임 축제 'AGF 2026' 개막",
+          "source": "뉴스타운",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724583",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "굿파트너2 : [6회 예고] 장나라, 김혜윤과 함께 유나 보호하기 위해 맡은 지승현 이혼 사건",
-          "source": "programs.sbs.co.kr",
-          "url": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC484555530",
-          "publishedAt": "2026-12-04T15:10:00.000Z",
+          "title": "넥슨, '파레이돌리아'·'아주르 프로밀리아'로 AGF 서브컬처 팬덤 확장",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261205000045",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "김혜윤 경악…지우고 싶은 여자가 의뢰인으로 (굿파트너2)",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261204/135142890/1",
-          "publishedAt": "2026-12-04T15:10:00.000Z",
+          "title": "SOOP \"버추얼 콘텐츠로 성장 돌파구\"…자체 버추얼그룹 추진",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204151800017",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "'굿파트너2' 장나라, 대상 받고 대표 되더니 레벨업",
-        "source": "머니투데이",
-        "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120407007259063",
-        "publishedAt": "2026-12-04T15:10:00.000Z",
+        "title": "킨텍스",
+        "source": "뉴스타운",
+        "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724583",
+        "publishedAt": "2026-12-05T00:40:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-04T15:10:00.000Z",
-      "firstSeenAt": "2026-12-04T20:23:25.904Z",
-      "lastSeenAt": "2026-12-04T20:23:25.904Z",
-      "title": "장나라",
-      "source": "머니투데이",
-      "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120407007259063",
+      "publishedAt": "2026-12-05T00:40:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "킨텍스",
+      "source": "뉴스타운",
+      "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724583",
+      "rank": 9
+    },
+    {
+      "id": "7f0644fe971677fc",
+      "issueKey": "비상계엄",
+      "issueTitle": "비상계엄",
+      "trendTitle": "비상계엄",
+      "approxTraffic": "500+",
+      "trafficScore": 500,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "김선수 전 대법관 긴급 기고 “계엄의 밤 여의도로 달려간 법관이 있었는가”",
+          "source": "시사IN",
+          "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58924",
+          "publishedAt": "2026-12-05T00:20:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "김선수 전 대법관 “법원의 내란 극복 의지 의심케 하는 정황 이어져”",
+          "source": "고발뉴스닷컴",
+          "url": "https://www.gobalnews.com/news/articleView.html?idxno=203223",
+          "publishedAt": "2026-12-05T00:20:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "법관들이 '최상목·이상민·재제청' 결자해지 촉구하라",
+          "source": "세상을 바꾸는 시민언론 민들레",
+          "url": "https://www.mindlenews.com/news/articleView.html?idxno=23474",
+          "publishedAt": "2026-12-05T00:20:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "비상계엄",
+        "source": "시사IN",
+        "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58924",
+        "publishedAt": "2026-12-05T00:20:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T00:20:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "비상계엄",
+      "source": "시사IN",
+      "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58924",
       "rank": 10
     }
   ],
@@ -577,6 +577,52 @@
       "url": "https://news.jtbc.co.kr/article/NB12331374"
     },
     {
+      "id": "5b316532439b3f5a",
+      "issueKey": "땅집고",
+      "issueTitle": "땅집고",
+      "trendTitle": "땅집고",
+      "approxTraffic": "2000+",
+      "trafficScore": 2000,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "현금 2550억으로 강남 애플 건물 사들인 '20대 자매' 정체 보니…",
+          "source": "땅집고",
+          "url": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402572.html",
+          "publishedAt": "2026-12-05T01:00:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "[초점] 유정현 넥슨 총수 두 딸 김정민·김정윤 소유 회사, ‘애플 강남’ 빌딩 2550억 전액 현금 매입 By 알파경제 alphabiz",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2199044",
+          "publishedAt": "2026-12-05T01:00:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "넥슨 계열 와이즈키즈, 강남 역삼동 토지·건물 2550억원에 취득",
+          "source": "디지털투데이",
+          "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=719365",
+          "publishedAt": "2026-12-05T01:00:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "땅집고",
+        "source": "땅집고",
+        "url": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402572.html",
+        "publishedAt": "2026-12-05T01:00:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T01:00:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "땅집고",
+      "source": "땅집고",
+      "url": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402572.html"
+    },
+    {
       "id": "4e4e174b837b0982",
       "issueKey": "경기 프리뷰",
       "issueTitle": "경기 프리뷰",
@@ -623,6 +669,52 @@
       "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-bayern-munich-vs-paderborn-2h30-ngay-5-12-vuot-kho-don-niem-vui"
     },
     {
+      "id": "3ca1f4cbf299caa8",
+      "issueKey": "이란",
+      "issueTitle": "이란",
+      "trendTitle": "이란",
+      "approxTraffic": "1000+",
+      "trafficScore": 1000,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "호르무즈 근처서 美 F-16 추락.. \"이란 미사일에 격추됐을 수도\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/international/international_general/2026/12/05/KLAXAHGL5FH6PHA4HKRSQOP6RQ/",
+          "publishedAt": "2026-12-05T01:30:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "미 F-16 전투기, 이란 인근 호르무즈 해협서 추락…조종사는 무인정으로 구조",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612050828001",
+          "publishedAt": "2026-12-05T01:30:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "미 언론 \"F-16, 이란에 격추 가능성\"‥트럼프 \"격추여부 몰라\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/6871148_36925.html",
+          "publishedAt": "2026-12-05T01:30:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "호르무즈 근처서 美 F-16 추락.. \"이란 미사일에 격추됐을 수도\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/international/international_general/2026/12/05/KLAXAHGL5FH6PHA4HKRSQOP6RQ/",
+        "publishedAt": "2026-12-05T01:30:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T01:30:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "이란",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/international/international_general/2026/12/05/KLAXAHGL5FH6PHA4HKRSQOP6RQ/"
+    },
+    {
       "id": "9abca7d2283351d5",
       "issueKey": "금오산",
       "issueTitle": "금오산",
@@ -667,6 +759,52 @@
       "title": "금오산",
       "source": "월간산",
       "url": "http://san.chosun.com/news/articleView.html?idxno=26367"
+    },
+    {
+      "id": "7f0644fe971677fc",
+      "issueKey": "비상계엄",
+      "issueTitle": "비상계엄",
+      "trendTitle": "비상계엄",
+      "approxTraffic": "500+",
+      "trafficScore": 500,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "김선수 전 대법관 긴급 기고 “계엄의 밤 여의도로 달려간 법관이 있었는가”",
+          "source": "시사IN",
+          "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58924",
+          "publishedAt": "2026-12-05T00:20:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "김선수 전 대법관 “법원의 내란 극복 의지 의심케 하는 정황 이어져”",
+          "source": "고발뉴스닷컴",
+          "url": "https://www.gobalnews.com/news/articleView.html?idxno=203223",
+          "publishedAt": "2026-12-05T00:20:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "법관들이 '최상목·이상민·재제청' 결자해지 촉구하라",
+          "source": "세상을 바꾸는 시민언론 민들레",
+          "url": "https://www.mindlenews.com/news/articleView.html?idxno=23474",
+          "publishedAt": "2026-12-05T00:20:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "비상계엄",
+        "source": "시사IN",
+        "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58924",
+        "publishedAt": "2026-12-05T00:20:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T00:20:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "비상계엄",
+      "source": "시사IN",
+      "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58924"
     },
     {
       "id": "b611f5d34d097821",
@@ -1196,6 +1334,144 @@
       "url": "https://www.chosun.com/english/sports-en/2026/12/02/777TMV3YPFDWDNII47FV5EURBY/"
     },
     {
+      "id": "fff1c2578b966e9e",
+      "issueKey": "코드 쿤스트",
+      "issueTitle": "코드 쿤스트",
+      "trendTitle": "코드 쿤스트",
+      "approxTraffic": "200+",
+      "trafficScore": 200,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "코드 쿤스트, 오늘 정규 6집 ‘프랭크스타’…BTS 정국 피처링",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8729059",
+          "publishedAt": "2026-12-05T01:20:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "기안84 \"마감 닥치면 창작 욕구 폭발\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261205_0003896954",
+          "publishedAt": "2026-12-05T01:20:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "코드 쿤스트, 배우 김고은 지원사격도 받았다…비주얼 아트워크 공개",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/music/6377071",
+          "publishedAt": "2026-12-05T01:20:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "코드 쿤스트, 오늘 정규 6집 ‘프랭크스타’…BTS 정국 피처링",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8729059",
+        "publishedAt": "2026-12-05T01:20:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T01:20:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "코드 쿤스트",
+      "source": "KBS 뉴스",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8729059"
+    },
+    {
+      "id": "eebbc0f1f59bddcb",
+      "issueKey": "이혜영",
+      "issueTitle": "이혜영",
+      "trendTitle": "이혜영",
+      "approxTraffic": "200+",
+      "trafficScore": 200,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "\"오늘 돈 한 푼 안 쓴다더니\"…이혜영, 명품 VIP룸서 즉석 '2천만 원' 플렉스 ('못말려')",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/03/MQ2TOYLGMM2DGZRQG5RDONJUGE/",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "“돈 한 푼 안 쓸 것”이라더니…이혜영, 루이비통 VIP룸서 ‘2000만 원’ 즉석 플렉스",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612031953003",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "'재혼' 이혜영, 루이비통 VIP룸서 '자산가 남편♥' 언급 \"사주길 잘했다 생각할 것\"",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/entertainment/2026-12-04/202612040100026760001694",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "\"오늘 돈 한 푼 안 쓴다더니\"…이혜영, 명품 VIP룸서 즉석 '2천만 원' 플렉스 ('못말려')",
+        "source": "Chosunbiz",
+        "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/03/MQ2TOYLGMM2DGZRQG5RDONJUGE/",
+        "publishedAt": "2026-12-05T00:40:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T00:40:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "이혜영",
+      "source": "Chosunbiz",
+      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/03/MQ2TOYLGMM2DGZRQG5RDONJUGE/"
+    },
+    {
+      "id": "0f850e0b862360b5",
+      "issueKey": "영공",
+      "issueTitle": "영공",
+      "trendTitle": "영공",
+      "approxTraffic": "200+",
+      "trafficScore": 200,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "안전지대 사라진 유럽...폴란드 주장에 발끈한 크렘린궁 [자막뉴스]",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0134_202612040856421584",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "\"美국무 '러, 평화 협상에 진지하지 않아'…트럼프와 엇박자\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204005800071",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "인접국까지 넘어온 러 미사일 피해…나토, ‘선제적 격추’ 놓고 의견 분분",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612032049015",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "영공",
+        "source": "YTN",
+        "url": "https://www.ytn.co.kr/_ln/0134_202612040856421584",
+        "publishedAt": "2026-12-05T00:40:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T00:40:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "영공",
+      "source": "YTN",
+      "url": "https://www.ytn.co.kr/_ln/0134_202612040856421584"
+    },
+    {
       "id": "359d6d438ee31fac",
       "issueKey": "정찰위성",
       "issueTitle": "정찰위성",
@@ -1608,6 +1884,190 @@
       "title": "병역",
       "source": "MBC 뉴스",
       "url": "https://imnews.imbc.com/news/2026/politics/article/6870685_36911.html"
+    },
+    {
+      "id": "dbc7de22fe151f4a",
+      "issueKey": "상생",
+      "issueTitle": "상생",
+      "trendTitle": "단체교섭",
+      "approxTraffic": "100+",
+      "trafficScore": 100,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "포스코 노사, 5개월 만에 단체교섭 마무리…\"상생·화합으로 철강위기 돌파\"",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612025356i",
+          "publishedAt": "2026-12-05T01:40:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "포스코 ‘기본급 2.6% 인상’ 협상 타결",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261202/135132958/2",
+          "publishedAt": "2026-12-05T01:40:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "[기자수첩] 포스코 노사, 갈등 넘어 상생의 길로… 위기 극복 위한 '아름다운 동행'에 박수를!",
+          "source": "폴리뉴스 Polinews",
+          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749847",
+          "publishedAt": "2026-12-05T01:40:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "포스코 노사, 5개월 만에 단체교섭 마무리…\"상생·화합으로 철강위기 돌파\"",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/202612025356i",
+        "publishedAt": "2026-12-05T01:40:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T01:40:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "상생",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612025356i"
+    },
+    {
+      "id": "69b94ef282571a2a",
+      "issueKey": "학교 폭력",
+      "issueTitle": "학교 폭력",
+      "trendTitle": "학교 폭력",
+      "approxTraffic": "100+",
+      "trafficScore": 100,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원체계 강화",
+          "source": "뉴스타운",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724576",
+          "publishedAt": "2026-12-05T01:30:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원 성과 공유",
+          "source": "일간투데이",
+          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=808585",
+          "publishedAt": "2026-12-05T01:30:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "인천시교육청, 학교폭력 피해학생 31명 심리치유 지원",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772285",
+          "publishedAt": "2026-12-05T01:30:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "학교 폭력",
+        "source": "뉴스타운",
+        "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724576",
+        "publishedAt": "2026-12-05T01:30:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T01:30:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "학교 폭력",
+      "source": "뉴스타운",
+      "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724576"
+    },
+    {
+      "id": "f227d7e44af7c90a",
+      "issueKey": "정동영",
+      "issueTitle": "정동영",
+      "trendTitle": "정동영",
+      "approxTraffic": "100+",
+      "trafficScore": 100,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "강경화 주미대사, 안보라인 교체에 “미국, 긍정적 모멘텀 기대 분위기”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612041824001",
+          "publishedAt": "2026-12-05T01:00:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "강경화 \"美, 외교안보라인 개편에 새 활력 기대…북미대화 가능성 여전\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/politics/2026/12/04/2026120417484870154",
+          "publishedAt": "2026-12-05T01:00:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "기자간담회하는 강경화 주미대사",
+          "source": "뉴시스",
+          "url": "https://mobile.newsis.com/photo/NISI20261204_0021556228",
+          "publishedAt": "2026-12-05T01:00:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "정동영",
+        "source": "경향신문",
+        "url": "https://www.khan.co.kr/article/202612041824001",
+        "publishedAt": "2026-12-05T01:00:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T01:00:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "정동영",
+      "source": "경향신문",
+      "url": "https://www.khan.co.kr/article/202612041824001"
+    },
+    {
+      "id": "d9cf4e7b0372c058",
+      "issueKey": "킨텍스",
+      "issueTitle": "킨텍스",
+      "trendTitle": "킨텍스",
+      "approxTraffic": "100+",
+      "trafficScore": 100,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "국내 최대 애니메이션·게임 축제 'AGF 2026' 개막",
+          "source": "뉴스타운",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724583",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "넥슨, '파레이돌리아'·'아주르 프로밀리아'로 AGF 서브컬처 팬덤 확장",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261205000045",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "SOOP \"버추얼 콘텐츠로 성장 돌파구\"…자체 버추얼그룹 추진",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204151800017",
+          "publishedAt": "2026-12-05T00:40:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "킨텍스",
+        "source": "뉴스타운",
+        "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724583",
+        "publishedAt": "2026-12-05T00:40:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-05T00:40:00.000Z",
+      "firstSeenAt": "2026-12-05T02:45:59.153Z",
+      "lastSeenAt": "2026-12-05T02:45:59.153Z",
+      "title": "킨텍스",
+      "source": "뉴스타운",
+      "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724583"
     },
     {
       "id": "bf2d549314ceea0a",
