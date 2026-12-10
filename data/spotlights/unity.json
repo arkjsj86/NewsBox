@@ -3,32 +3,32 @@
   "type": "release-and-videos",
   "source": "Unity Releases + Unity Korea YouTube",
   "sourceMode": "official-release+youtube-rss",
-  "lastUpdatedAt": "2026-12-09T20:03:26.987Z",
+  "lastUpdatedAt": "2026-12-10T09:12:41.175Z",
   "title": "Unity Latest Release",
   "description": "최신 Unity 릴리스와 Unity Korea 공식 채널 영상을 함께 보여줍니다.",
   "release": {
     "title": "Unity Latest Release",
-    "familyLabel": "Unity 6.3",
-    "version": "6000.3.30f1",
-    "releasedAt": "2026-12-03T00:00:00.000Z",
-    "releaseNotesUrl": "https://unity.com/releases/editor/whats-new/6000.3.30f1",
+    "familyLabel": "Unity 6.7",
+    "version": "6000.7.0f1",
+    "releasedAt": "2026-12-09T00:00:00.000Z",
+    "releaseNotesUrl": "https://unity.com/releases/editor/whats-new/6000.7.0f1",
     "linkLabel": "릴리스 노트"
   },
   "videoCount": 2,
   "videos": [
     {
-      "id": "wo9Mj6T5Yuk",
-      "title": "[AI 스멜 피하기 시리즈] 웹처럼 보이는 게임 UI",
-      "url": "https://www.youtube.com/shorts/wo9Mj6T5Yuk",
-      "publishedAt": "2026-12-09T01:07:09.000Z",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/wo9Mj6T5Yuk/hqdefault.jpg"
+      "id": "mRt9-aBctRg",
+      "title": "Unity Industry Webinar: 유니티와 퇴근 전에 끝내는 AI 디지털 트윈",
+      "url": "https://www.youtube.com/watch?v=mRt9-aBctRg",
+      "publishedAt": "2026-12-10T06:49:57.000Z",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/mRt9-aBctRg/hqdefault.jpg"
     },
     {
-      "id": "8LZywWrS57A",
-      "title": "[AI 스멜 피하기 시리즈] AI 티는 기본값에서",
-      "url": "https://www.youtube.com/shorts/8LZywWrS57A",
-      "publishedAt": "2026-12-08T00:48:29.000Z",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/8LZywWrS57A/hqdefault.jpg"
+      "id": "KB0xuQE9Te4",
+      "title": "[AI 스멜 피하기 시리즈] 스타일 일관성과 인간미",
+      "url": "https://www.youtube.com/shorts/KB0xuQE9Te4",
+      "publishedAt": "2026-12-10T01:18:26.000Z",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/KB0xuQE9Te4/hqdefault.jpg"
     }
   ],
   "releaseSourceUrl": "https://unity.com/releases/editor/latest",
@@ -39,8 +39,8 @@
     {
       "key": "release",
       "source": "Unity Releases",
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "version": "6000.7.0f1"
     },
     {
       "key": "youtube",
