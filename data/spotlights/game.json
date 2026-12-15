@@ -3,7 +3,7 @@
   "type": "free-games-and-issues",
   "source": "Epic Games Store + Ruliweb BEST 뉴스 + Inven 주요뉴스",
   "sourceMode": "official-store-api+html",
-  "lastUpdatedAt": "2026-12-14T09:26:25.817Z",
+  "lastUpdatedAt": "2026-12-15T09:34:50.853Z",
   "title": "에픽게임즈 이주의 무료게임",
   "description": "Epic Games Store KR 무료 배포와 루리웹·인벤 인기 게임 이슈를 함께 보여줍니다.",
   "sourceUrl": "https://store.epicgames.com/ko/free-games",
@@ -26,28 +26,28 @@
       "sourceUrl": "https://bbs.ruliweb.com/best",
       "items": [
         {
-          "title": "김용하 본부장, ‘디나미스 원’ 공식 입장에 대한 입장 표명",
-          "url": "https://bbs.ruliweb.com/news/read/232993",
-          "meta": "댓글 160"
-        },
-        {
           "title": "마도 저항 완화와 또다시 소통 약속, '마비노기 모바일' 시즌3 쇼케이스",
           "url": "https://bbs.ruliweb.com/news/read/233275",
-          "meta": "댓글 35"
-        },
-        {
-          "title": "㈜카카오게임즈 ‘패스 오브 엑자일 2’, 지난주 5일(토) 헤비메탈 그룹 ‘디아블로’의 ‘공짜송’ 공개 중",
-          "url": "https://bbs.ruliweb.com/news/read/233020",
-          "meta": "댓글 20"
+          "meta": "댓글 44"
         },
         {
           "title": "메이플스토리, 메카닉 리마스터와 ‘오버워치’ 콜라보",
           "url": "https://bbs.ruliweb.com/news/read/233279",
-          "meta": "댓글 11"
+          "meta": "댓글 15"
+        },
+        {
+          "title": "㈜카카오게임즈 ‘패스 오브 엑자일 2’, 지난주 5일(토) 헤비메탈 그룹 ‘디아블로’의 ‘공짜송’ 공개 중",
+          "url": "https://bbs.ruliweb.com/news/read/233020",
+          "meta": "댓글 21"
         },
         {
           "title": "㈜카카오게임즈 ‘패스 오브 엑자일 2’ 12일 정식 출시… 무료 플레이 전환",
           "url": "https://bbs.ruliweb.com/news/read/233210",
+          "meta": "댓글 12"
+        },
+        {
+          "title": "넥슨, 신임 대표이사에 강대현 넥슨코리아 대표 내정",
+          "url": "https://bbs.ruliweb.com/news/read/233093",
           "meta": "댓글 12"
         }
       ]
@@ -58,29 +58,29 @@
       "sourceUrl": "https://www.inven.co.kr/webzine/news/?hotnews=1",
       "items": [
         {
-          "title": "격전지 성주 교체 많았다! 26차 공성전 주요 이슈",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324531",
-          "meta": "리니지 클래식 · 6시간 전"
+          "title": "FC 온라인 27TOTY 투표 시작, 26년 최고의 선수는?",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324600",
+          "meta": "FC 온라인 · 1시간 전"
         },
         {
-          "title": "인피니티 첫 신 선출 종료! 새 주인 맞은 기존 서버들",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324529",
-          "meta": "솔: 인챈트 · 2026-12-12"
+          "title": "넷마블문화재단, 남양주에 41호 게임문화체험관 개관",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324599",
+          "meta": "2시간 전"
         },
         {
-          "title": "각성 에이전트 등장! 검사 2026 칼페온 연회 모아보기",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324528",
-          "meta": "검은사막 · 2026-12-12"
+          "title": "마도서를 회수하는 갸루 마법사 클랜, '고서점 몽월당'",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324598",
+          "meta": "아스트라에 오라티오 · 3시간 전"
         },
         {
-          "title": "강유정 후보자 \"세액공제 대상 확대·공제율 상향 노력\"",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324521",
-          "meta": "2026-12-11"
+          "title": "창세기전 모바일, 신규 캐릭터 시그마 추가",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324597",
+          "meta": "창세기전 모바일 · 3시간 전"
         },
         {
-          "title": "조계원 \"게임 육성도 필요\"에 강유정 \"지스타 확장 고민\"",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324516",
-          "meta": "2026-12-11"
+          "title": "검은사막 모바일, 신규 클래스 에이전트 출시",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324596",
+          "meta": "검은사막 모바일 · 3시간 전"
         }
       ]
     }
@@ -93,10 +93,16 @@
       "itemCount": 1
     },
     {
-      "key": "game-issues",
-      "source": "Ruliweb BEST 뉴스 + Inven 주요뉴스",
-      "ok": false,
-      "error": "fetch failed"
+      "key": "ruliweb-issues",
+      "source": "Ruliweb BEST 뉴스",
+      "ok": true,
+      "itemCount": 5
+    },
+    {
+      "key": "inven-issues",
+      "source": "Inven 주요뉴스",
+      "ok": true,
+      "itemCount": 5
     }
   ]
 }
