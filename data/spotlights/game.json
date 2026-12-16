@@ -3,7 +3,7 @@
   "type": "free-games-and-issues",
   "source": "Epic Games Store + Ruliweb BEST 뉴스 + Inven 주요뉴스",
   "sourceMode": "official-store-api+html",
-  "lastUpdatedAt": "2026-12-16T05:37:34.701Z",
+  "lastUpdatedAt": "2026-12-16T16:45:34.486Z",
   "title": "에픽게임즈 이주의 무료게임",
   "description": "Epic Games Store KR 무료 배포와 루리웹·인벤 인기 게임 이슈를 함께 보여줍니다.",
   "sourceUrl": "https://store.epicgames.com/ko/free-games",
@@ -28,17 +28,12 @@
         {
           "title": "마도 저항 완화와 또다시 소통 약속, '마비노기 모바일' 시즌3 쇼케이스",
           "url": "https://bbs.ruliweb.com/news/read/233275",
-          "meta": "댓글 44"
+          "meta": "댓글 46"
         },
         {
           "title": "메이플스토리, 메카닉 리마스터와 ‘오버워치’ 콜라보",
           "url": "https://bbs.ruliweb.com/news/read/233279",
           "meta": "댓글 15"
-        },
-        {
-          "title": "㈜카카오게임즈 ‘패스 오브 엑자일 2’, 지난주 5일(토) 헤비메탈 그룹 ‘디아블로’의 ‘공짜송’ 공개 중",
-          "url": "https://bbs.ruliweb.com/news/read/233020",
-          "meta": "댓글 21"
         },
         {
           "title": "㈜카카오게임즈 ‘패스 오브 엑자일 2’ 12일 정식 출시… 무료 플레이 전환",
@@ -49,6 +44,11 @@
           "title": "넥슨, 신임 대표이사에 강대현 넥슨코리아 대표 내정",
           "url": "https://bbs.ruliweb.com/news/read/233093",
           "meta": "댓글 12"
+        },
+        {
+          "title": "엔비디아, 프레임 워프 기술 적용된 ‘리플렉스 2’ 선보여",
+          "url": "https://bbs.ruliweb.com/news/read/233098",
+          "meta": "댓글 3"
         }
       ]
     },
@@ -58,29 +58,29 @@
       "sourceUrl": "https://www.inven.co.kr/webzine/news/?hotnews=1",
       "items": [
         {
-          "title": "FC 온라인 27TOTY 투표 시작, 26년 최고의 선수는?",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324600",
-          "meta": "FC 온라인 · 1시간 전"
+          "title": "동심 가득! 펄어비스 '도깨비' 신규 트레일러 공개",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324657",
+          "meta": "도깨비 · 2시간 전"
         },
         {
-          "title": "넷마블문화재단, 남양주에 41호 게임문화체험관 개관",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324599",
-          "meta": "2시간 전"
+          "title": "포지션별 왕좌 오른 5인, \"내년에도 더 높은 곳 향해 달린다\"",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324656",
+          "meta": "리그 오브 레전드 · 4시간 전"
         },
         {
-          "title": "마도서를 회수하는 갸루 마법사 클랜, '고서점 몽월당'",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324598",
-          "meta": "아스트라에 오라티오 · 3시간 전"
+          "title": "유니폼 벗고 깔끔한 슈트차림, 2026 LCK 어워즈 레드카펫",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324654",
+          "meta": "리그 오브 레전드 · 7시간 전"
         },
         {
-          "title": "창세기전 모바일, 신규 캐릭터 시그마 추가",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324597",
-          "meta": "창세기전 모바일 · 3시간 전"
+          "title": "이엠텍 SAPPHIRE, 다나와 히트브랜드 연속 선정",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324648",
+          "meta": "8시간 전"
         },
         {
-          "title": "검은사막 모바일, 신규 클래스 에이전트 출시",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324596",
-          "meta": "검은사막 모바일 · 3시간 전"
+          "title": "조텍, RTX 50 구매 후기 이벤트 12월 진행",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324646",
+          "meta": "8시간 전"
         }
       ]
     }
@@ -93,10 +93,16 @@
       "itemCount": 1
     },
     {
-      "key": "game-issues",
-      "source": "Ruliweb BEST 뉴스 + Inven 주요뉴스",
-      "ok": false,
-      "error": "fetch failed"
+      "key": "ruliweb-issues",
+      "source": "Ruliweb BEST 뉴스",
+      "ok": true,
+      "itemCount": 5
+    },
+    {
+      "key": "inven-issues",
+      "source": "Inven 주요뉴스",
+      "ok": true,
+      "itemCount": 5
     }
   ]
 }

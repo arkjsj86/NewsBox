@@ -3,7 +3,7 @@
   "type": "release-and-videos",
   "source": "Unity Releases + Unity Korea YouTube",
   "sourceMode": "official-release+youtube-rss",
-  "lastUpdatedAt": "2026-12-16T05:37:34.701Z",
+  "lastUpdatedAt": "2026-12-16T16:45:34.486Z",
   "title": "Unity Latest Release",
   "description": "최신 Unity 릴리스와 Unity Korea 공식 채널 영상을 함께 보여줍니다.",
   "release": {
@@ -17,18 +17,18 @@
   "videoCount": 2,
   "videos": [
     {
+      "id": "wfEvx403K-Y",
+      "title": "KIN:D Barabin’s Expedition: 5년간 2D를 기반으로 개발하던 게임에 3D 고저차 기능을 넣은 이유와 방법 등",
+      "url": "https://www.youtube.com/watch?v=wfEvx403K-Y",
+      "publishedAt": "2026-12-16T04:16:55.000Z",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/wfEvx403K-Y/hqdefault.jpg"
+    },
+    {
       "id": "_TwcQjMUpWU",
       "title": "Steel Maiden: AI가 두려워, AI와 게임을 만들었다",
       "url": "https://www.youtube.com/watch?v=_TwcQjMUpWU",
       "publishedAt": "2026-12-15T08:47:34.000Z",
       "thumbnailUrl": "https://i4.ytimg.com/vi/_TwcQjMUpWU/hqdefault.jpg"
-    },
-    {
-      "id": "39jn6G6MA58",
-      "title": "Unity로 완성한 손그림 카툰 1인칭 슈터, FPS로 되살아난 1930년대 카툰: ‘MOUSE: P.I. For Hire’",
-      "url": "https://www.youtube.com/watch?v=39jn6G6MA58",
-      "publishedAt": "2026-12-15T02:37:44.000Z",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/39jn6G6MA58/hqdefault.jpg"
     }
   ],
   "releaseSourceUrl": "https://unity.com/releases/editor/latest",
@@ -45,8 +45,8 @@
     {
       "key": "youtube",
       "source": "Unity Korea YouTube",
-      "ok": false,
-      "error": "HTTP 503"
+      "ok": true,
+      "itemCount": 2
     }
   ]
 }
