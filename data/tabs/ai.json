@@ -4,9 +4,27 @@
   "description": "한국어 AI 뉴스와 업계 흐름을 빠르게 확인하는 탭",
   "sourceMode": "korean-rss",
   "contentLocale": "ko-KR",
-  "lastUpdatedAt": "2026-12-15T09:34:50.853Z",
+  "lastUpdatedAt": "2026-12-16T05:37:34.701Z",
   "articleCount": 12,
   "articles": [
+    {
+      "id": "1d796e81b034c31c",
+      "title": "더 중요해진 AI 역량의 증명, 결과물이 아닌 판단의 기록으로",
+      "url": "https://www.itworld.co.kr/article/4261410/%EB%8D%94-%EC%A4%91%EC%9A%94%ED%95%B4%EC%A7%84-ai-%EC%97%AD%EB%9F%89%EC%9D%98-%EC%A6%9D%EB%AA%85-%EA%B2%B0%EA%B3%BC%EB%AC%BC%EC%9D%B4-%EC%95%84%EB%8B%8C-%ED%8C%90%EB%8B%A8%EC%9D%98-%EA%B8%B0%EB%A1%9D.html",
+      "source": "ITWorld Korea",
+      "publishedAt": "2026-12-16T00:06:11.000Z",
+      "summary": "건설 소프트웨어 업체 프로코어 테크놀로지스(Procore Technologies)의 데이터 엔지니어링 선임 매니저 시시르 테와리 는 프로코어 고위 경영진에게 데이터 파이프라인 구축을 돕는 AI 지원 시스템을 시연하면서, 코드를 얼마나 빠르게 생성하는지 보여주는 사례 이상의 것을 준비했다. 시연에는 AI의 작업을 검증하는 데 쓴 테스트, 사람이 넘겨받도록 AI가 멈춰 선 지점, AI가 실...",
+      "tab": "ai"
+    },
+    {
+      "id": "90e583cdee3984c9",
+      "title": "범용 상품이 된 클라우드 LLM, 모델 교체형 아키텍처로 가야 하는 이유",
+      "url": "https://www.itworld.co.kr/article/4261392/%EB%B2%94%EC%9A%A9-%EC%83%81%ED%92%88%EC%9D%B4-%EB%90%9C-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-llm-%EB%AA%A8%EB%8D%B8-%EA%B5%90%EC%B2%B4%ED%98%95-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98%EB%A1%9C.html",
+      "source": "ITWorld Korea",
+      "publishedAt": "2026-12-15T23:41:06.000Z",
+      "summary": "필자는 지난 4년 동안 클라우드와 AI 업계가 낯익은 드라마를 재연하는 모습을 지켜봤다. 몇 달에 한 번꼴로 새로운 모델 공급업체가 등장해, 업무 방식을 새롭게 정의하겠다고 약속하는 획기적인 파운데이션 모델을 요란하게 알린다. 오픈AI, 앤트로픽, 구글, 메타, 미스트랄(Mistral), 그리고 끝없이 쏟아지는 벤처 투자 기반 신생 업체가 숨 가쁜 질주를 벌이며, 기업 아키텍트를 지치게...",
+      "tab": "ai"
+    },
     {
       "id": "5dd2e74f0d085e90",
       "title": "강유정 문체부 장관 “AI 시대 인간의 선택·결정권 지켜야... 실효성 있는 저작권 보호 마련”",
@@ -95,24 +113,6 @@
       "source": "ITWorld Korea",
       "publishedAt": "2026-12-07T00:36:53.000Z",
       "summary": "앤트로픽이 최근 디지털 세계를 떠받치는 핵심 암호화 기술 일부가 AI 때문에 크게 흔들렸을지 모른다는 추측이 주말 내내 이어졌다. 사실관계를 따져 보면 위협은 우려했던 것보다 훨씬 덜 심각해 보이지만, 공격자와 방어자 모두에게 쓸모 있는 AI 기반 보안의 양면성은 분명히 드러났다. 그럼에도 AI가 이제 의미 있는 암호 분석 성과를 내놓고 있음을 시사한다. 실제로 벌어진 일은 대부분 이론...",
-      "tab": "ai"
-    },
-    {
-      "id": "227c1c0cd922190d",
-      "title": "AWS, “AI 비용 줄이려면 최첨단 모델 고집 말아야”…오픈 웨이트 모델 에르고 공개",
-      "url": "https://www.itworld.co.kr/article/4257136/aws-ai-%EB%B9%84%EC%9A%A9-%EC%A4%84%EC%9D%B4%EB%A0%A4%EB%A9%B4-%EC%B5%9C%EC%B2%A8%EB%8B%A8-%EB%AA%A8%EB%8D%B8-%EA%B3%A0%EC%A7%91-%EB%A7%90%EC%95%84%EC%95%BC%EC%98%A4%ED%94%88-%EC%9B%A8.html",
-      "source": "ITWorld Korea",
-      "publishedAt": "2026-12-07T00:04:37.000Z",
-      "summary": "AI를 생산적으로 활용하는 데 언제나 최고 수준의 프런티어 모델이 필요한 것은 아니다. 때로는 충분히 괜찮은 AI 모델만으로도 업무를 해낼 수 있다. 이번 주 열린 리인벤트 콘퍼런스에서 AWS 경영진이 전한 여러 AI 비용 절감 메시지 중 하나다. 에이전트와 코딩 같은 일부 워크로드는 최상위 모델에서 더 저렴한 모델로 바꿔도 동등한 결과를 얻을 수 있다는 설명이다. AWS의 CEO 맷...",
-      "tab": "ai"
-    },
-    {
-      "id": "428b3e65464b6ca4",
-      "title": "대시보드는 녹색인데 버그는 통과…AI 코드 리뷰의 맹점",
-      "url": "https://www.itworld.co.kr/article/4256580/ai-%EC%BD%94%EB%93%9C-%EA%B2%80%ED%86%A0-%EB%8F%84%EA%B5%AC%EB%A5%BC-%EC%8B%A0%EB%A2%B0%ED%95%98%EA%B8%B0-%EC%A0%84%EC%97%90-%EB%A8%BC%EC%A0%80-%EB%B2%84%EA%B7%B8%EB%A5%BC-%EC%8B%AC%EC%96%B4%EB%B3%B4.html",
-      "source": "ITWorld Korea",
-      "publishedAt": "2026-12-04T00:43:43.000Z",
-      "summary": "AI 코드 리뷰는 아주 짧은 기간에 실험 단계에서 기본 도구로 자리 잡았다. 현재 많은 팀에서 사람이 보기 전에 모델이 모든 풀 리퀘스트를 먼저 읽고, 코멘트를 남기고, 수정안을 제안하며, 갈수록 작은 변경은 직접 승인하기도 한다. 엔지니어링 리더에게 도구를 어떻게 선택했는지 물으면 답변은 그럴듯하다. 유용한 코멘트를 남기고, 개발자가 상당수를 수용하며, 사람이 놓치던 문제를 잡아낸다는...",
       "tab": "ai"
     }
   ]
