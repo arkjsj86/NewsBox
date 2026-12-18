@@ -7,479 +7,479 @@
   "title": "Hot Issue",
   "updatedLabel": "Google Trends KR",
   "description": "Google Trends KR 실시간 이슈를 3시간마다 정각에 다시 불러옵니다.",
-  "lastUpdatedAt": "2026-12-17T19:31:48.560Z",
+  "lastUpdatedAt": "2026-12-18T00:13:29.752Z",
   "rankingLimit": 10,
   "historyRetentionHours": 48,
   "itemCount": 10,
   "items": [
     {
-      "id": "4c015f4f2de0454f",
-      "issueKey": "토마스 프랑크",
-      "issueTitle": "토마스 프랑크",
-      "trendTitle": "토마스 프랑크",
-      "approxTraffic": "2000+",
-      "trafficScore": 2000,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "토트넘서 못한 우승까지 단 두 걸음…팰리스 이끌고 준결승 오른 프랑크의 결연한 각오 \"승리 위해 전력 다할 것\"",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A5-%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%AE-%E1%84%80%E1%85%A5%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%B7--%E1%84%91%E1%85%A2%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF%E1%84%80%E1%85%A9-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%8B%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%91%E1%85%B3%E1%84%85%E1%85%A1%E1%86%BC%E1%84%8F%E1%85%B3%E1%84%8B%E1%85%B4-%E1%84%80%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%A9-%E1%84%89%E1%85%B3%E1%86%BC%E1%84%85%E1%85%B5-%E1%84%8B%E1%85%B1%E1%84%92%E1%85%A2-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%83%E1%85%A1%E1%84%92%E1%85%A1%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/bltef6d454191f25add",
-          "publishedAt": "2026-12-17T17:10:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "‘팀버 결승골’ 크리스털 팰리스, 선덜랜드 꺾고 리그컵 4강",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2662117",
-          "publishedAt": "2026-12-17T17:10:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "“컵대회 4강전 홈앤드어웨이 방식 끔찍”···프랑크 팰리스 감독 작심 비판 “25일간 8경기, 져도 윈윈”",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612160850003",
-          "publishedAt": "2026-12-17T17:10:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "토마스 프랑크",
-        "source": "Goal.com",
-        "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A5-%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%AE-%E1%84%80%E1%85%A5%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%B7--%E1%84%91%E1%85%A2%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF%E1%84%80%E1%85%A9-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%8B%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%91%E1%85%B3%E1%84%85%E1%85%A1%E1%86%BC%E1%84%8F%E1%85%B3%E1%84%8B%E1%85%B4-%E1%84%80%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%A9-%E1%84%89%E1%85%B3%E1%86%BC%E1%84%85%E1%85%B5-%E1%84%8B%E1%85%B1%E1%84%92%E1%85%A2-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%83%E1%85%A1%E1%84%92%E1%85%A1%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/bltef6d454191f25add",
-        "publishedAt": "2026-12-17T17:10:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-17T17:10:00.000Z",
-      "firstSeenAt": "2026-12-17T19:31:48.560Z",
-      "lastSeenAt": "2026-12-17T19:31:48.560Z",
-      "title": "토마스 프랑크",
-      "source": "Goal.com",
-      "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A5-%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%AE-%E1%84%80%E1%85%A5%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%B7--%E1%84%91%E1%85%A2%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF%E1%84%80%E1%85%A9-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%8B%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%91%E1%85%B3%E1%84%85%E1%85%A1%E1%86%BC%E1%84%8F%E1%85%B3%E1%84%8B%E1%85%B4-%E1%84%80%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%A9-%E1%84%89%E1%85%B3%E1%86%BC%E1%84%85%E1%85%B5-%E1%84%8B%E1%85%B1%E1%84%92%E1%85%A2-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%83%E1%85%A1%E1%84%92%E1%85%A1%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/bltef6d454191f25add",
-      "rank": 1
-    },
-    {
-      "id": "1423f69f6745ccc8",
-      "issueKey": "대진연",
-      "issueTitle": "대진연",
-      "trendTitle": "대진연",
-      "approxTraffic": "2000+",
-      "trafficScore": 2000,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "간담회 나온 與청년위원장 \"탄핵 납득 청년 거의 없다\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/",
-          "publishedAt": "2026-12-17T16:40:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "시민단체들, 조희대 탄핵 촉구‥\"무너진 사법 신뢰에 성찰 없어\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10001305_36918.html",
-          "publishedAt": "2026-12-17T16:40:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "\"용기 낸 시국선언에 돌아온 건 조롱과 의심\"… 계명대 학생들, 與에 쓴소리",
-          "source": "매일신문",
-          "url": "https://www.imaeil.com/page/view/2026121717210669380",
-          "publishedAt": "2026-12-17T16:40:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "대진연",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/",
-        "publishedAt": "2026-12-17T16:40:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-17T16:40:00.000Z",
-      "firstSeenAt": "2026-12-17T19:31:48.560Z",
-      "lastSeenAt": "2026-12-17T19:31:48.560Z",
-      "title": "대진연",
-      "source": "조선일보",
-      "url": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/",
-      "rank": 2
-    },
-    {
-      "id": "565619daa7599f09",
-      "issueKey": "스팀 겨울할인",
-      "issueTitle": "스팀 겨울할인",
-      "trendTitle": "스팀 겨울할인",
-      "approxTraffic": "100+",
-      "trafficScore": 100,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "'정령의 기사단' 80% 할인, CFK 겨울 프로모션 시작",
-          "source": "디스이즈게임",
-          "url": "https://www.thisisgame.com/articles/434380",
-          "publishedAt": "2026-12-17T15:40:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "연말연시 불태울 게임 찾자, 스팀 겨울 할인 18일 시작",
-          "source": "게임메카",
-          "url": "https://www.gamemeca.com/view.php?gid=1785621",
-          "publishedAt": "2026-12-17T15:40:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "CFK 스팀·닌텐도 스위치 겨울 할인 프로모션 진행, 최대 80% 할인",
-          "source": "게임포커스",
-          "url": "http://www.gamefocus.co.kr/detail.php?number=181341",
-          "publishedAt": "2026-12-17T15:40:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "스팀 겨울할인",
-        "source": "디스이즈게임",
-        "url": "https://www.thisisgame.com/articles/434380",
-        "publishedAt": "2026-12-17T15:40:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-17T15:40:00.000Z",
-      "firstSeenAt": "2026-12-17T19:31:48.560Z",
-      "lastSeenAt": "2026-12-17T19:31:48.560Z",
-      "title": "스팀 겨울할인",
-      "source": "디스이즈게임",
-      "url": "https://www.thisisgame.com/articles/434380",
-      "rank": 3
-    },
-    {
-      "id": "fb8a8c01dd97149f",
-      "issueKey": "초혼",
-      "issueTitle": "초혼",
-      "trendTitle": "혼인",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "혼인신고하면 현금 100만원…초혼·재혼 상관없이 정부가 쏜다",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261217580518",
-          "publishedAt": "2026-12-17T14:40:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "“결혼하면 100만원 쏜다”…전남광주, 혼인지원금 도입",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20127847",
-          "publishedAt": "2026-12-17T14:40:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "전남광주통합특별시, 내년부터 혼인지원금 부부당 최대 100만 원",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/RPR20261216001400353",
-          "publishedAt": "2026-12-17T14:40:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "혼인신고하면 현금 100만원…초혼·재혼 상관없이 정부가 쏜다",
-        "source": "경기일보",
-        "url": "https://www.kyeonggi.com/article/20261217580518",
-        "publishedAt": "2026-12-17T14:40:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-17T14:40:00.000Z",
-      "firstSeenAt": "2026-12-17T19:31:48.560Z",
-      "lastSeenAt": "2026-12-17T19:31:48.560Z",
-      "title": "초혼",
-      "source": "경기일보",
-      "url": "https://www.kyeonggi.com/article/20261217580518",
-      "rank": 4
-    },
-    {
-      "id": "95d272f86bf94512",
-      "issueKey": "김우석",
-      "issueTitle": "김우석",
-      "trendTitle": "김우석",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "김우석 강나언 2년 만에 결별...“좋은 동료로” [공식]",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12236580",
-          "publishedAt": "2026-12-17T14:30:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "군 복무도 버텼는데…김우석X강나언, 공개 열애 2년 만에 결별",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898061",
-          "publishedAt": "2026-12-17T14:30:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "21개월 기다린 임지연·18개월 기다린 강나언, 꽃신 꺾였다..군대 기다렸더니 '이별' 엔딩 [Oh!쎈 이슈]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GI2WIOLDGJSTSOBYGFRDOMRZGI/",
-          "publishedAt": "2026-12-17T14:30:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "김우석 강나언 2년 만에 결별...“좋은 동료로” [공식]",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/hot-issues/12236580",
-        "publishedAt": "2026-12-17T14:30:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-17T14:30:00.000Z",
-      "firstSeenAt": "2026-12-17T19:31:48.560Z",
-      "lastSeenAt": "2026-12-17T19:31:48.560Z",
-      "title": "김우석",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/hot-issues/12236580",
-      "rank": 5
-    },
-    {
       "id": "055ca318f1ddeee1",
       "issueKey": "마이크론",
       "issueTitle": "마이크론",
       "trendTitle": "마이크론",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
+      "approxTraffic": "2000+",
+      "trafficScore": 2000,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=852619",
-          "publishedAt": "2026-12-17T14:20:00.000Z",
+          "title": "700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612187634i",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "마이크론, 모더나, 머크, 엔비디아,",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04828166645679504",
-          "publishedAt": "2026-12-17T14:20:00.000Z",
+          "title": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261218016700009",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "마이크론 D-1, 먼저 볼 숫자는 다음 분기 674억 달러… 시나리오 세 칸과 하이닉스 반응 12번",
-          "source": "네이버 프리미엄콘텐츠",
-          "url": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/261216190902124jz",
-          "publishedAt": "2026-12-17T14:20:00.000Z",
+          "title": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001482_37012.html",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심",
-        "source": "제민일보",
-        "url": "https://www.jemin.com/news/articleView.html?idxno=852619",
-        "publishedAt": "2026-12-17T14:20:00.000Z",
+        "title": "700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/202612187634i",
+        "publishedAt": "2026-12-17T23:00:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-17T14:20:00.000Z",
-      "firstSeenAt": "2026-12-17T19:31:48.560Z",
-      "lastSeenAt": "2026-12-17T19:31:48.560Z",
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
       "title": "마이크론",
-      "source": "제민일보",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=852619",
-      "rank": 6
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612187634i",
+      "rank": 1
     },
     {
-      "id": "a0eadd0b05bc2eca",
-      "issueKey": "연구",
-      "issueTitle": "연구",
-      "trendTitle": "연구",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "'누리호 4차 발사 성공' 등 국가 연구성과 100선 발표",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261217093800017",
-          "publishedAt": "2026-12-17T14:10:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "ETRI, '국가연구개발 우수 성과' 8년 연속 최다 선정",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1219332",
-          "publishedAt": "2026-12-17T14:10:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "누리호 쏘고 AI로 유전자 교정…대한민국 과학기술 100대 성과는",
-          "source": "디지털데일리",
-          "url": "https://www.ddaily.co.kr/page/view/2026121710393567306",
-          "publishedAt": "2026-12-17T14:10:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "'누리호 4차 발사 성공' 등 국가 연구성과 100선 발표",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261217093800017",
-        "publishedAt": "2026-12-17T14:10:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-17T14:10:00.000Z",
-      "firstSeenAt": "2026-12-17T19:31:48.560Z",
-      "lastSeenAt": "2026-12-17T19:31:48.560Z",
-      "title": "연구",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261217093800017",
-      "rank": 7
-    },
-    {
-      "id": "590f2a3e6ebd6540",
-      "issueKey": "편의점",
-      "issueTitle": "편의점",
-      "trendTitle": "편의점",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "[2026결산] \"한국인 일상을 산다\"…방한객 2천만명이 다시 쓴 유통 지도",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261214047700030",
-          "publishedAt": "2026-12-17T14:00:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "외국인 ‘뚱바’ 열풍에 얼음컵까지 불티… CU 매출 50% 껑충",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/distribution/channel/2026/12/17/AUW4GH2FKBD2FBIKLXVUI5YFOE/",
-          "publishedAt": "2026-12-17T14:00:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "“또 왔어요”…‘부산앓이’ 성지 올영 남포타운 가보니 [쇼핑이 관광이 된 나라③]",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2658042",
-          "publishedAt": "2026-12-17T14:00:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "편의점",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261214047700030",
-        "publishedAt": "2026-12-17T14:00:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "firstSeenAt": "2026-12-17T19:31:48.560Z",
-      "lastSeenAt": "2026-12-17T19:31:48.560Z",
-      "title": "편의점",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214047700030",
-      "rank": 8
-    },
-    {
-      "id": "e1b752bea988494d",
-      "issueKey": "압구정동",
-      "issueTitle": "압구정동",
-      "trendTitle": "압구정동",
+      "id": "4f95f5ffde4b4dc2",
+      "issueKey": "규탄",
+      "issueTitle": "규탄",
+      "trendTitle": "규탄",
       "approxTraffic": "500+",
       "trafficScore": 500,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "압구정 36억·반포 22억 '뚝'…강남 분위기 심상치 않다 [시장톡]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026121631496",
-          "publishedAt": "2026-12-17T14:00:00.000Z",
+          "title": "새벽 3시, 2166명 뜻 모았다…고대 학생총회 ‘규탄’ 결의",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12333586",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "강남발 집값 하락, 어디까지 이어질까",
-          "source": "톱클래스",
-          "url": "http://topclass.chosun.com/news/articleView.html?idxno=37208",
-          "publishedAt": "2026-12-17T14:00:00.000Z",
+          "title": "고대 학생총회 새벽 종료…‘曺탄핵 규탄’ 98.4% 찬성으로 의결",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261218/135223135/2",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "'강남 집값 상징' 원베일리 3채중 1채꼴 매물로",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1219438",
-          "publishedAt": "2026-12-17T14:00:00.000Z",
+          "title": "고려대 '조희대 탄핵 규탄' 결의‥\"과도한 국회 권한\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001454_37012.html",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "압구정동",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/2026121631496",
-        "publishedAt": "2026-12-17T14:00:00.000Z",
+        "title": "새벽 3시, 2166명 뜻 모았다…고대 학생총회 ‘규탄’ 결의",
+        "source": "JTBC",
+        "url": "https://news.jtbc.co.kr/article/NB12333586",
+        "publishedAt": "2026-12-17T23:00:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "firstSeenAt": "2026-12-17T19:31:48.560Z",
-      "lastSeenAt": "2026-12-17T19:31:48.560Z",
-      "title": "압구정동",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121631496",
-      "rank": 9
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "규탄",
+      "source": "JTBC",
+      "url": "https://news.jtbc.co.kr/article/NB12333586",
+      "rank": 2
     },
     {
-      "id": "749fb835159a3f2b",
-      "issueKey": "노무현",
-      "issueTitle": "노무현",
-      "trendTitle": "노무현",
+      "id": "041e54a219d0e3af",
+      "issueKey": "김병주",
+      "issueTitle": "김병주",
+      "trendTitle": "김병주",
+      "approxTraffic": "1000+",
+      "trafficScore": 1000,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "공소청 사건심의위, '홈플러스 사태' MBK 김병주 회장 기소 권고",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217188400004",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "해 넘기는 MBK 제재…홈플러스 사태 악화가 영향 줄까",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261217_0003913795",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "공소청 사건심의위, MBK 김병주 기소 권고…피해자 측 \"신속한 처분을\"(종합)",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612172230251116",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "공소청 사건심의위, '홈플러스 사태' MBK 김병주 회장 기소 권고",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261217188400004",
+        "publishedAt": "2026-12-17T23:00:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "김병주",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217188400004",
+      "rank": 3
+    },
+    {
+      "id": "e5d27ef5bd18caf4",
+      "issueKey": "가상자산",
+      "issueTitle": "가상자산",
+      "trendTitle": "가상자산",
+      "approxTraffic": "500+",
+      "trafficScore": 500,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "한국첨단소재, 양자내성 보안 넘어 가상자산 지갑 권한 감시까지",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612180819405336",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "가상자산 지갑 승인만으로 자산 탈취...악성 토큰 사용 권한 관리 시급",
+          "source": "지티티코리아",
+          "url": "https://www.gttkorea.com/news/articleView.html?idxno=28029",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "바이비트, 이더리움 지갑 탈취 의심 거래 1562건 분석",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/blockchain/456457",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "한국첨단소재, 양자내성 보안 넘어 가상자산 지갑 권한 감시까지",
+        "source": "파이낸셜뉴스",
+        "url": "https://www.fnnews.com/news/202612180819405336",
+        "publishedAt": "2026-12-17T22:50:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T22:50:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "가상자산",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612180819405336",
+      "rank": 4
+    },
+    {
+      "id": "e04f1c0038c79c6c",
+      "issueKey": "환희",
+      "issueTitle": "환희",
+      "trendTitle": "환희",
       "approxTraffic": "200+",
       "trafficScore": 200,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "\"노무현이 옳았다, 원칙 버린 우리가 바보\"…2007년 탈당한 '정동영의 고백'",
-          "source": "뉴스토마토",
-          "url": "https://www.newstomato.com/ReadNews.aspx?no=1324552",
-          "publishedAt": "2026-12-17T13:40:00.000Z",
+          "title": "결혼 못 한 이유?...\"환희-브라이언, 부부 궁합 이혼도 못해\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708512226850",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "천주교정의평화연대,\"노무현 계승은 오늘의 책임으로 입증해야\"",
-          "source": "뉴스팟",
-          "url": "http://www.todaysn.com/458319",
-          "publishedAt": "2026-12-17T13:40:00.000Z",
+          "title": "환희母, 아들과 궁합 보다가 눈물 “같이 살면 안 돼” (살림남)",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261217/135218838/1",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "【白雲漫評】 칼을 들기 전에 거울부터 보라",
-          "source": "씨원뉴스",
-          "url": "https://www.c1news.kr/news/articleView.html?idxno=205991",
-          "publishedAt": "2026-12-17T13:40:00.000Z",
+          "title": "환희, 브라이언과 '열애설' 해명했는데…무속인 \"남녀 부부 궁합, 이혼도 못 해\"",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025564",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "\"노무현이 옳았다, 원칙 버린 우리가 바보\"…2007년 탈당한 '정동영의 고백'",
-        "source": "뉴스토마토",
-        "url": "https://www.newstomato.com/ReadNews.aspx?no=1324552",
-        "publishedAt": "2026-12-17T13:40:00.000Z",
+        "title": "결혼 못 한 이유?...\"환희-브라이언, 부부 궁합 이혼도 못해\"",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708512226850",
+        "publishedAt": "2026-12-17T22:50:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-17T13:40:00.000Z",
-      "firstSeenAt": "2026-12-17T19:31:48.560Z",
-      "lastSeenAt": "2026-12-17T19:31:48.560Z",
-      "title": "노무현",
-      "source": "뉴스토마토",
-      "url": "https://www.newstomato.com/ReadNews.aspx?no=1324552",
+      "publishedAt": "2026-12-17T22:50:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "환희",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708512226850",
+      "rank": 5
+    },
+    {
+      "id": "d7391eeb0e31d263",
+      "issueKey": "한화그룹",
+      "issueTitle": "한화그룹",
+      "trendTitle": "한화그룹",
+      "approxTraffic": "100+",
+      "trafficScore": 100,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "한화그룹, 10억원 지역화폐로 경남 '골목상권 살리기'",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261217_0003913038",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "한화, 경남에 지역 화폐 10억 지원",
+          "source": "경남매일",
+          "url": "https://www.gnmaeil.com/news/articleView.html?idxno=601179",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "한화그룹, 경남 취약계층에 지역화폐 10억 지원…골목상권도 활성화",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/busan-gyeongnam/6389754",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "한화그룹, 10억원 지역화폐로 경남 '골목상권 살리기'",
+        "source": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261217_0003913038",
+        "publishedAt": "2026-12-17T22:50:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T22:50:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "한화그룹",
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261217_0003913038",
+      "rank": 6
+    },
+    {
+      "id": "d834c9584c0c9461",
+      "issueKey": "숙련도",
+      "issueTitle": "숙련도",
+      "trendTitle": "임금",
+      "approxTraffic": "2000+",
+      "trafficScore": 2000,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "숙련도·성과 따라 차등 보상…노동부 임금체계 개선 우수기업 6곳",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217114800530",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "조선 숙련공엔 수당, IT 직원은 직접 승급 신청…임금체계 바꾸는 기업들",
+          "source": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007486",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "'연공' 대신 '직무·성과' 보상…임금체계 개선 6곳 우수기업",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912503",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "숙련도·성과 따라 차등 보상…노동부 임금체계 개선 우수기업 6곳",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261217114800530",
+        "publishedAt": "2026-12-17T22:40:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T22:40:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "숙련도",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217114800530",
+      "rank": 7
+    },
+    {
+      "id": "c1e7e7504075209d",
+      "issueKey": "운세",
+      "issueTitle": "운세",
+      "trendTitle": "운세",
+      "approxTraffic": "2000+",
+      "trafficScore": 2000,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "[김나인의 주말의 운세] 12월 18일(금)~12월 20일(일)(오늘의 띠별 운세, 생년월일 운세)",
+          "source": "경인일보",
+          "url": "https://www.kyeongin.com/article/1776988",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "[오늘의 운세] 2026년 12월 18일 별자리 운세",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01374326645679832&amp;mediaCodeNo=257",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "김원상의 오늘의 운세 12월 18일(음력 11월 10일)",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=852523",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "[김나인의 주말의 운세] 12월 18일(금)~12월 20일(일)(오늘의 띠별 운세, 생년월일 운세)",
+        "source": "경인일보",
+        "url": "https://www.kyeongin.com/article/1776988",
+        "publishedAt": "2026-12-17T22:40:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T22:40:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "운세",
+      "source": "경인일보",
+      "url": "https://www.kyeongin.com/article/1776988",
+      "rank": 8
+    },
+    {
+      "id": "8d9250bf44fde93b",
+      "issueKey": "셀트리온",
+      "issueTitle": "셀트리온",
+      "trendTitle": "셀트리온",
+      "approxTraffic": "100+",
+      "trafficScore": 100,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "셀트리온 '앱토즈마' 美 수요 증가로 공급 제한…이탈리아 긴급 수입",
+          "source": "메디코파마",
+          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70971",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "[바이오스냅] 셀트리온, 안과질환 치료제 '아이덴젤트' 브라질 출시",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217156700017",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "자가면역·항암제 이어 안과질환까지 … 셀트리온, 브라질서 '아이덴젤트' 출시",
+          "source": "뉴데일리 경제",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750245.html",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "셀트리온 '앱토즈마' 美 수요 증가로 공급 제한…이탈리아 긴급 수입",
+        "source": "메디코파마",
+        "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70971",
+        "publishedAt": "2026-12-17T22:40:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T22:40:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "셀트리온",
+      "source": "메디코파마",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70971",
+      "rank": 9
+    },
+    {
+      "id": "39d2f7838319f462",
+      "issueKey": "s p 500",
+      "issueTitle": "s&p 500",
+      "trendTitle": "s&p 500",
+      "approxTraffic": "500+",
+      "trafficScore": 500,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "Wall Street Surges as AI Investment Expansion News Boosts Confidence",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008898853",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "US stocks rise as chip and tech shares rebound",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/en/en-international/2026/12/18/4LETBBZZDRDUBE24RTGHDT6NR4/",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "s&p 500",
+        "source": "SBS 뉴스",
+        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008898853",
+        "publishedAt": "2026-12-17T22:40:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T22:40:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "s&p 500",
+      "source": "SBS 뉴스",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008898853",
       "rank": 10
     }
   ],
@@ -621,6 +621,165 @@
       "title": "장윤정",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261217131600004"
+    },
+    {
+      "id": "055ca318f1ddeee1",
+      "issueKey": "마이크론",
+      "issueTitle": "마이크론",
+      "trendTitle": "마이크론",
+      "approxTraffic": "2000+",
+      "trafficScore": 2000,
+      "relevanceScore": 3,
+      "articleCount": 6,
+      "relatedArticles": [
+        {
+          "title": "700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612187634i",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=852619",
+          "publishedAt": "2026-12-17T14:20:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261218016700009",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "마이크론, 모더나, 머크, 엔비디아,",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04828166645679504",
+          "publishedAt": "2026-12-17T14:20:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001482_37012.html",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
+          "relevanceScore": 1
+        },
+        {
+          "title": "마이크론 D-1, 먼저 볼 숫자는 다음 분기 674억 달러… 시나리오 세 칸과 하이닉스 반응 12번",
+          "source": "네이버 프리미엄콘텐츠",
+          "url": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/261216190902124jz",
+          "publishedAt": "2026-12-17T14:20:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/202612187634i",
+        "publishedAt": "2026-12-17T23:00:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "firstSeenAt": "2026-12-17T19:31:48.560Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "마이크론",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612187634i"
+    },
+    {
+      "id": "d834c9584c0c9461",
+      "issueKey": "숙련도",
+      "issueTitle": "숙련도",
+      "trendTitle": "임금",
+      "approxTraffic": "2000+",
+      "trafficScore": 2000,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "숙련도·성과 따라 차등 보상…노동부 임금체계 개선 우수기업 6곳",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217114800530",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "조선 숙련공엔 수당, IT 직원은 직접 승급 신청…임금체계 바꾸는 기업들",
+          "source": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007486",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "'연공' 대신 '직무·성과' 보상…임금체계 개선 6곳 우수기업",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912503",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "숙련도·성과 따라 차등 보상…노동부 임금체계 개선 우수기업 6곳",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261217114800530",
+        "publishedAt": "2026-12-17T22:40:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T22:40:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "숙련도",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217114800530"
+    },
+    {
+      "id": "c1e7e7504075209d",
+      "issueKey": "운세",
+      "issueTitle": "운세",
+      "trendTitle": "운세",
+      "approxTraffic": "2000+",
+      "trafficScore": 2000,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "[김나인의 주말의 운세] 12월 18일(금)~12월 20일(일)(오늘의 띠별 운세, 생년월일 운세)",
+          "source": "경인일보",
+          "url": "https://www.kyeongin.com/article/1776988",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "[오늘의 운세] 2026년 12월 18일 별자리 운세",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01374326645679832&amp;mediaCodeNo=257",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "김원상의 오늘의 운세 12월 18일(음력 11월 10일)",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=852523",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "[김나인의 주말의 운세] 12월 18일(금)~12월 20일(일)(오늘의 띠별 운세, 생년월일 운세)",
+        "source": "경인일보",
+        "url": "https://www.kyeongin.com/article/1776988",
+        "publishedAt": "2026-12-17T22:40:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T22:40:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "운세",
+      "source": "경인일보",
+      "url": "https://www.kyeongin.com/article/1776988"
     },
     {
       "id": "4c015f4f2de0454f",
@@ -991,6 +1150,52 @@
       "url": "https://www.yna.co.kr/view/AKR20261216024100004"
     },
     {
+      "id": "041e54a219d0e3af",
+      "issueKey": "김병주",
+      "issueTitle": "김병주",
+      "trendTitle": "김병주",
+      "approxTraffic": "1000+",
+      "trafficScore": 1000,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "공소청 사건심의위, '홈플러스 사태' MBK 김병주 회장 기소 권고",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217188400004",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "해 넘기는 MBK 제재…홈플러스 사태 악화가 영향 줄까",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261217_0003913795",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "공소청 사건심의위, MBK 김병주 기소 권고…피해자 측 \"신속한 처분을\"(종합)",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612172230251116",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "공소청 사건심의위, '홈플러스 사태' MBK 김병주 회장 기소 권고",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261217188400004",
+        "publishedAt": "2026-12-17T23:00:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "김병주",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217188400004"
+    },
+    {
       "id": "17d5b20ecdb5b09d",
       "issueKey": "어린이",
       "issueTitle": "어린이",
@@ -1265,6 +1470,144 @@
       "title": "지명 할까",
       "source": "조선일보",
       "url": "https://www.chosun.com/sports/baseball/2026/12/16/MEZTENDDHA4WGOJRGFRWIMZZHE/"
+    },
+    {
+      "id": "4f95f5ffde4b4dc2",
+      "issueKey": "규탄",
+      "issueTitle": "규탄",
+      "trendTitle": "규탄",
+      "approxTraffic": "500+",
+      "trafficScore": 500,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "새벽 3시, 2166명 뜻 모았다…고대 학생총회 ‘규탄’ 결의",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12333586",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "고대 학생총회 새벽 종료…‘曺탄핵 규탄’ 98.4% 찬성으로 의결",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261218/135223135/2",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "고려대 '조희대 탄핵 규탄' 결의‥\"과도한 국회 권한\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001454_37012.html",
+          "publishedAt": "2026-12-17T23:00:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "새벽 3시, 2166명 뜻 모았다…고대 학생총회 ‘규탄’ 결의",
+        "source": "JTBC",
+        "url": "https://news.jtbc.co.kr/article/NB12333586",
+        "publishedAt": "2026-12-17T23:00:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "규탄",
+      "source": "JTBC",
+      "url": "https://news.jtbc.co.kr/article/NB12333586"
+    },
+    {
+      "id": "e5d27ef5bd18caf4",
+      "issueKey": "가상자산",
+      "issueTitle": "가상자산",
+      "trendTitle": "가상자산",
+      "approxTraffic": "500+",
+      "trafficScore": 500,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "한국첨단소재, 양자내성 보안 넘어 가상자산 지갑 권한 감시까지",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612180819405336",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "가상자산 지갑 승인만으로 자산 탈취...악성 토큰 사용 권한 관리 시급",
+          "source": "지티티코리아",
+          "url": "https://www.gttkorea.com/news/articleView.html?idxno=28029",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "바이비트, 이더리움 지갑 탈취 의심 거래 1562건 분석",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/blockchain/456457",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "한국첨단소재, 양자내성 보안 넘어 가상자산 지갑 권한 감시까지",
+        "source": "파이낸셜뉴스",
+        "url": "https://www.fnnews.com/news/202612180819405336",
+        "publishedAt": "2026-12-17T22:50:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T22:50:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "가상자산",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612180819405336"
+    },
+    {
+      "id": "39d2f7838319f462",
+      "issueKey": "s p 500",
+      "issueTitle": "s&p 500",
+      "trendTitle": "s&p 500",
+      "approxTraffic": "500+",
+      "trafficScore": 500,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "Wall Street Surges as AI Investment Expansion News Boosts Confidence",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008898853",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "US stocks rise as chip and tech shares rebound",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/en/en-international/2026/12/18/4LETBBZZDRDUBE24RTGHDT6NR4/",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "s&p 500",
+        "source": "SBS 뉴스",
+        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008898853",
+        "publishedAt": "2026-12-17T22:40:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T22:40:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "s&p 500",
+      "source": "SBS 뉴스",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008898853"
     },
     {
       "id": "e1b752bea988494d",
@@ -1727,6 +2070,52 @@
       "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215185942u0G"
     },
     {
+      "id": "e04f1c0038c79c6c",
+      "issueKey": "환희",
+      "issueTitle": "환희",
+      "trendTitle": "환희",
+      "approxTraffic": "200+",
+      "trafficScore": 200,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "결혼 못 한 이유?...\"환희-브라이언, 부부 궁합 이혼도 못해\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708512226850",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "환희母, 아들과 궁합 보다가 눈물 “같이 살면 안 돼” (살림남)",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261217/135218838/1",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "환희, 브라이언과 '열애설' 해명했는데…무속인 \"남녀 부부 궁합, 이혼도 못 해\"",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025564",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "결혼 못 한 이유?...\"환희-브라이언, 부부 궁합 이혼도 못해\"",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708512226850",
+        "publishedAt": "2026-12-17T22:50:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-17T22:50:00.000Z",
+      "firstSeenAt": "2026-12-18T00:13:29.752Z",
+      "lastSeenAt": "2026-12-18T00:13:29.752Z",
+      "title": "환희",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708512226850"
+    },
+    {
       "id": "fb8a8c01dd97149f",
       "issueKey": "초혼",
       "issueTitle": "초혼",
@@ -1817,52 +2206,6 @@
       "title": "김우석",
       "source": "매일경제",
       "url": "https://www.mk.co.kr/news/hot-issues/12236580"
-    },
-    {
-      "id": "055ca318f1ddeee1",
-      "issueKey": "마이크론",
-      "issueTitle": "마이크론",
-      "trendTitle": "마이크론",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=852619",
-          "publishedAt": "2026-12-17T14:20:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "마이크론, 모더나, 머크, 엔비디아,",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04828166645679504",
-          "publishedAt": "2026-12-17T14:20:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "마이크론 D-1, 먼저 볼 숫자는 다음 분기 674억 달러… 시나리오 세 칸과 하이닉스 반응 12번",
-          "source": "네이버 프리미엄콘텐츠",
-          "url": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/261216190902124jz",
-          "publishedAt": "2026-12-17T14:20:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심",
-        "source": "제민일보",
-        "url": "https://www.jemin.com/news/articleView.html?idxno=852619",
-        "publishedAt": "2026-12-17T14:20:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-17T14:20:00.000Z",
-      "firstSeenAt": "2026-12-17T19:31:48.560Z",
-      "lastSeenAt": "2026-12-17T19:31:48.560Z",
-      "title": "마이크론",
-      "source": "제민일보",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=852619"
     },
     {
       "id": "a0eadd0b05bc2eca",
@@ -2001,328 +2344,6 @@
       "title": "노무현",
       "source": "뉴스토마토",
       "url": "https://www.newstomato.com/ReadNews.aspx?no=1324552"
-    },
-    {
-      "id": "0856861b0a0d01f5",
-      "issueKey": "구성환",
-      "issueTitle": "구성환",
-      "trendTitle": "구성환",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "구성환, 알고보니 1일 2팩+요거트..습기 찬 욕실서 포착된 배우 모드 ('나혼산')",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/ME3TAODEGIZDQMBRGI3GIOLEGM/",
-          "publishedAt": "2026-12-17T11:20:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "'나 혼자 산다' 구성환, 영화 촬영 앞두고 '배우 모드'…\"오전은 가볍게\"",
-          "source": "iMBC 연예",
-          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/528434",
-          "publishedAt": "2026-12-17T11:20:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "구성환, ‘입금 후’ 비주얼 맞아요? 본업 배우 모드 켜고 피부 관리(나혼산)",
-          "source": "뉴스엔",
-          "url": "https://m.newsen.com/news_view.php?uid=202612171304156710",
-          "publishedAt": "2026-12-17T11:20:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "구성환, 알고보니 1일 2팩+요거트..습기 찬 욕실서 포착된 배우 모드 ('나혼산')",
-        "source": "Chosunbiz",
-        "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/ME3TAODEGIZDQMBRGI3GIOLEGM/",
-        "publishedAt": "2026-12-17T11:20:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-17T11:20:00.000Z",
-      "firstSeenAt": "2026-12-17T12:29:29.382Z",
-      "lastSeenAt": "2026-12-17T12:29:29.382Z",
-      "title": "구성환",
-      "source": "Chosunbiz",
-      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/ME3TAODEGIZDQMBRGI3GIOLEGM/"
-    },
-    {
-      "id": "e103609c886b25b7",
-      "issueKey": "교통망",
-      "issueTitle": "교통망",
-      "trendTitle": "교통망",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "고흥~광주, 대전~제천… 고속道 23개 새로 뚫는다",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/transport-environment/2026/12/17/CJE3FJZ54JEONDGYUNJBLFXHRE/",
-          "publishedAt": "2026-12-17T10:50:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "국가간선도로망 7736km→8426km…지방권 중심으로 확대",
-          "source": "대한민국 정책브리핑",
-          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978129",
-          "publishedAt": "2026-12-17T10:50:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "도로 교통망 크게 확충…사통팔달 도시로",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740807",
-          "publishedAt": "2026-12-17T10:50:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "도로 교통망 크게 확충…사통팔달 도시로",
-        "source": "KBS 뉴스",
-        "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740807",
-        "publishedAt": "2026-12-17T10:50:00.000Z",
-        "relevanceScore": 1
-      },
-      "publishedAt": "2026-12-17T10:50:00.000Z",
-      "firstSeenAt": "2026-12-17T12:29:29.382Z",
-      "lastSeenAt": "2026-12-17T12:29:29.382Z",
-      "title": "교통망",
-      "source": "KBS 뉴스",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740807"
-    },
-    {
-      "id": "002b2c38e1578ee5",
-      "issueKey": "두산 베어스",
-      "issueTitle": "두산 베어스",
-      "trendTitle": "두산 베어스",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "또 한 번의 황금기를 꿈꾸며… 두산의 내일 밝히는 ‘두 살 터울’ 네 남자",
-          "source": "스포츠월드",
-          "url": "https://www.sportsworldi.com/newsView/20261216510471",
-          "publishedAt": "2026-12-17T10:20:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "'홍창기 보니, 구자욱이 싸게 느껴진다' 308억, 100억 연속 대충격...그런데 두산이 성적 내버리면",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/17/GY4DANRZME3WGODBMM4GENDCGQ/",
-          "publishedAt": "2026-12-17T10:20:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "“발은 안 빨라도 되는데…” 외부 보강 ‘불발’ 두산, 외인 타자 영입 ‘더’ 중요해졌다 [SS시선집중]",
-          "source": "스포츠서울",
-          "url": "https://www.sportsseoul.com/news/read/1657068",
-          "publishedAt": "2026-12-17T10:20:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "두산 베어스",
-        "source": "스포츠월드",
-        "url": "https://www.sportsworldi.com/newsView/20261216510471",
-        "publishedAt": "2026-12-17T10:20:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-17T10:20:00.000Z",
-      "firstSeenAt": "2026-12-17T12:29:29.382Z",
-      "lastSeenAt": "2026-12-17T12:29:29.382Z",
-      "title": "두산 베어스",
-      "source": "스포츠월드",
-      "url": "https://www.sportsworldi.com/newsView/20261216510471"
-    },
-    {
-      "id": "64e9eb62b210d862",
-      "issueKey": "윤석민",
-      "issueTitle": "윤석민",
-      "trendTitle": "윤석민",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "류현진, LA 다저스 계약 비화…“마감 20초 전 600만 달러 더 올렸다”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261217/135217118/1",
-          "publishedAt": "2026-12-17T10:20:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "\"FA? 무조건 돈 많이 주는 곳\"…김구라, 양현종에 야구 조언",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121707074780975",
-          "publishedAt": "2026-12-17T10:20:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "'라디오스타' 오늘(16일) 야구 특집⋯류현진ㆍ윤석민ㆍ황재균ㆍ양현종 출연",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2661844",
-          "publishedAt": "2026-12-17T10:20:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "'라디오스타' 오늘(16일) 야구 특집⋯류현진ㆍ윤석민ㆍ황재균ㆍ양현종 출연",
-        "source": "이투데이",
-        "url": "https://www.etoday.co.kr/news/view/2661844",
-        "publishedAt": "2026-12-17T10:20:00.000Z",
-        "relevanceScore": 1
-      },
-      "publishedAt": "2026-12-17T10:20:00.000Z",
-      "firstSeenAt": "2026-12-17T12:29:29.382Z",
-      "lastSeenAt": "2026-12-17T12:29:29.382Z",
-      "title": "윤석민",
-      "source": "이투데이",
-      "url": "https://www.etoday.co.kr/news/view/2661844"
-    },
-    {
-      "id": "aaf030aac8b548a2",
-      "issueKey": "england vs south africa",
-      "issueTitle": "england vs south africa",
-      "trendTitle": "england vs south africa",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "South Africa v England: first men’s cricket Test, day one – live",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates?page=with:block-6b23cf668f08de297189ee48",
-          "publishedAt": "2026-12-17T10:00:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "SA vs ENG 2026/27, SA vs ENG 1st Test Match Report, December 17 - 21, 2026 - Openers hand England dominant start",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-report",
-          "publishedAt": "2026-12-17T10:00:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "South Africa vs England, first Test, Johannesburg, day one",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/cricket/live-blog/13624486/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-play-at-wanderers-in-johannesburg7",
-          "publishedAt": "2026-12-17T10:00:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "england vs south africa",
-        "source": "The Guardian",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates?page=with:block-6b23cf668f08de297189ee48",
-        "publishedAt": "2026-12-17T10:00:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-17T10:00:00.000Z",
-      "firstSeenAt": "2026-12-17T12:29:29.382Z",
-      "lastSeenAt": "2026-12-17T12:29:29.382Z",
-      "title": "england vs south africa",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates?page=with:block-6b23cf668f08de297189ee48"
-    },
-    {
-      "id": "1fe9bad91e4d71fa",
-      "issueKey": "자화전자",
-      "issueTitle": "자화전자",
-      "trendTitle": "자화전자",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "삼기, 휴머노이드 로봇 상체 프레임 6배 규모 추가 수주",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1218926",
-          "publishedAt": "2026-12-17T03:10:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "주가 80% 폭락하더니…하루 만에 17% 급등 '반전' [종목+]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026121755136",
-          "publishedAt": "2026-12-17T03:10:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "교보증권 “자화전자, 글로벌 휴머노이드 3사 공급망 진입 기대…기업가치 재평가 필요”",
-          "source": "팝콘뉴스",
-          "url": "http://www.popcornnews.net/news/articleView.html?idxno=144460",
-          "publishedAt": "2026-12-17T03:10:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "교보증권 “자화전자, 글로벌 휴머노이드 3사 공급망 진입 기대…기업가치 재평가 필요”",
-        "source": "팝콘뉴스",
-        "url": "http://www.popcornnews.net/news/articleView.html?idxno=144460",
-        "publishedAt": "2026-12-17T03:10:00.000Z",
-        "relevanceScore": 1
-      },
-      "publishedAt": "2026-12-17T03:10:00.000Z",
-      "firstSeenAt": "2026-12-17T04:52:08.067Z",
-      "lastSeenAt": "2026-12-17T04:52:08.067Z",
-      "title": "자화전자",
-      "source": "팝콘뉴스",
-      "url": "http://www.popcornnews.net/news/articleView.html?idxno=144460"
-    },
-    {
-      "id": "6ce31c3716ff29c9",
-      "issueKey": "실종자",
-      "issueTitle": "실종자",
-      "trendTitle": "실종자",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "네팔, 8월 대홍수 사망 4027명, 실종자 포함 4627명으로 확정",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261217_0003912713",
-          "publishedAt": "2026-12-17T02:50:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "네팔 \"8월 대홍수 참사로 4627명 사망·실종 확인\"",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/world/asia-australia/6390024",
-          "publishedAt": "2026-12-17T02:50:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "[단독] 못 찾은 성인 실종자 63%가 남성…20대는 여자가 더 많아",
-          "source": "더팩트",
-          "url": "https://news.tf.co.kr/read/ptoday/2402065.htm",
-          "publishedAt": "2026-12-17T02:50:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "네팔, 8월 대홍수 사망 4027명, 실종자 포함 4627명으로 확정",
-        "source": "뉴시스",
-        "url": "https://www.newsis.com/view/NISX20261217_0003912713",
-        "publishedAt": "2026-12-17T02:50:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-17T02:50:00.000Z",
-      "firstSeenAt": "2026-12-17T04:52:08.067Z",
-      "lastSeenAt": "2026-12-17T04:52:08.067Z",
-      "title": "실종자",
-      "source": "뉴시스",
-      "url": "https://www.newsis.com/view/NISX20261217_0003912713"
     }
   ]
 }
