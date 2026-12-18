@@ -3,7 +3,7 @@
   "type": "free-games-and-issues",
   "source": "Epic Games Store + Ruliweb BEST 뉴스 + Inven 주요뉴스",
   "sourceMode": "official-store-api+html",
-  "lastUpdatedAt": "2026-12-18T17:27:12.328Z",
+  "lastUpdatedAt": "2026-12-18T21:39:00.679Z",
   "title": "에픽게임즈 이주의 무료게임",
   "description": "Epic Games Store KR 무료 배포와 루리웹·인벤 인기 게임 이슈를 함께 보여줍니다.",
   "sourceUrl": "https://store.epicgames.com/ko/free-games",
@@ -33,12 +33,7 @@
         {
           "title": "마도 저항 완화와 또다시 소통 약속, '마비노기 모바일' 시즌3 쇼케이스",
           "url": "https://bbs.ruliweb.com/news/read/233275",
-          "meta": "댓글 48"
-        },
-        {
-          "title": "㈜카카오게임즈 ‘패스 오브 엑자일 2’ 12일 정식 출시… 무료 플레이 전환",
-          "url": "https://bbs.ruliweb.com/news/read/233210",
-          "meta": "댓글 12"
+          "meta": "댓글 49"
         },
         {
           "title": "카렌에게도 목소리가, '프린세스 메이커 : 에언의 아이들' 한국어 및 일어 음성 추가",
@@ -49,6 +44,11 @@
           "title": "㈜카카오게임즈 ‘패스 오브 엑자일 2’, 글로벌 동시 접속자 95만 8천 명 기록",
           "url": "https://bbs.ruliweb.com/news/read/233333",
           "meta": "댓글 13"
+        },
+        {
+          "title": "'쵸비' 5개 부문 수상, 2026 LCK 어워드 시상식",
+          "url": "https://bbs.ruliweb.com/news/read/233469",
+          "meta": "댓글 3"
         }
       ]
     },
@@ -58,29 +58,29 @@
       "sourceUrl": "https://www.inven.co.kr/webzine/news/?hotnews=1",
       "items": [
         {
-          "title": "민트로켓, 데이브 더 다이버 공식 모드 지원 예고",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324764",
-          "meta": "데이브 더 다이버 · 43분 전"
+          "title": "『만해!』 던파, ‘블리치 천년혈전편’과 컬래버레이션 예고",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324772",
+          "meta": "던전 앤 파이터 · 9시간 전"
         },
         {
-          "title": "반다이남코 엔터테인먼트, 스팀 겨울 세일 1월 5일까지 진행",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324763",
-          "meta": "44분 전"
+          "title": "마계전기 디스가이아7, 신규 DLC 및 스위치 2 에디션 출시",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324773",
+          "meta": "마계전기 디스가이아7 · 9시간 전"
         },
         {
-          "title": "스완송, 18일부터 한국어 공식 지원 시작",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324762",
-          "meta": "스완 송 · 45분 전"
+          "title": "토탈워: 워해머 40K, 연말 방송으로 신규 플레이 영상 공개",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324771",
+          "meta": "토탈워: 워해머 40K · 9시간 전"
         },
         {
-          "title": "발로란트 코리아 오픈 예선, 참가 신청 시작",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324761",
-          "meta": "발로란트 · 45분 전"
+          "title": "2026 하이원 e스포츠 대상, '페이커' 대상 수상",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324770",
+          "meta": "9시간 전"
         },
         {
-          "title": "어센드투제로, 엔딩 이후 즐길 제로 차원 추가",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324756",
-          "meta": "어센드 투 제로 · 4시간 전"
+          "title": "던파 제국기사 신규 전직 '에버블랙'과 '기수' 공개",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324768",
+          "meta": "던전 앤 파이터 · 9시간 전"
         }
       ]
     }
@@ -93,10 +93,16 @@
       "itemCount": 1
     },
     {
-      "key": "game-issues",
-      "source": "Ruliweb BEST 뉴스 + Inven 주요뉴스",
-      "ok": false,
-      "error": "fetch failed"
+      "key": "ruliweb-issues",
+      "source": "Ruliweb BEST 뉴스",
+      "ok": true,
+      "itemCount": 5
+    },
+    {
+      "key": "inven-issues",
+      "source": "Inven 주요뉴스",
+      "ok": true,
+      "itemCount": 5
     }
   ]
 }
