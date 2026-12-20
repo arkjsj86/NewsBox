@@ -3,7 +3,7 @@
   "type": "free-games-and-issues",
   "source": "Epic Games Store + Ruliweb BEST 뉴스 + Inven 주요뉴스",
   "sourceMode": "official-store-api+html",
-  "lastUpdatedAt": "2026-12-19T23:44:39.215Z",
+  "lastUpdatedAt": "2026-12-20T03:52:49.349Z",
   "title": "에픽게임즈 이주의 무료게임",
   "description": "Epic Games Store KR 무료 배포와 루리웹·인벤 인기 게임 이슈를 함께 보여줍니다.",
   "sourceUrl": "https://store.epicgames.com/ko/free-games",
@@ -36,14 +36,14 @@
           "meta": "댓글 9"
         },
         {
-          "title": "㈜카카오게임즈 ‘패스 오브 엑자일 2’, 글로벌 동시 접속자 95만 8천 명 기록",
-          "url": "https://bbs.ruliweb.com/news/read/233333",
+          "title": "㈜엔씨 ‘김택진’ 창업자 중심 ‘단독대표제로 전환’",
+          "url": "https://bbs.ruliweb.com/news/read/233565",
           "meta": "댓글 13"
         },
         {
-          "title": "㈜엔씨 ‘김택진’ 창업자 중심 ‘단독대표제로 전환’",
-          "url": "https://bbs.ruliweb.com/news/read/233565",
-          "meta": "댓글 10"
+          "title": "㈜카카오게임즈 ‘패스 오브 엑자일 2’, 글로벌 동시 접속자 95만 8천 명 기록",
+          "url": "https://bbs.ruliweb.com/news/read/233333",
+          "meta": "댓글 13"
         },
         {
           "title": "'쵸비' 5개 부문 수상, 2026 LCK 어워드 시상식",
@@ -60,12 +60,12 @@
         {
           "title": "무극의 패왕 태오 온다! 2026 세븐나이츠 페스티벌 요약",
           "url": "https://www.inven.co.kr/webzine/news/?news=324786",
-          "meta": "세븐나이츠 리버스 · 12시간 전"
+          "meta": "세븐나이츠 리버스 · 19시간 전"
         },
         {
           "title": "지혜의 틈새는 무슨 던전? 던파 DDC의 네 가지 이야기",
           "url": "https://www.inven.co.kr/webzine/news/?news=324781",
-          "meta": "던전 앤 파이터 · 14시간 전"
+          "meta": "던전 앤 파이터 · 21시간 전"
         },
         {
           "title": "『만해!』 던파, ‘블리치 천년혈전편’과 컬래버레이션 예고",
@@ -93,10 +93,16 @@
       "error": "Epic free games payload did not contain active free games."
     },
     {
-      "key": "game-issues",
-      "source": "Ruliweb BEST 뉴스 + Inven 주요뉴스",
-      "ok": false,
-      "error": "fetch failed"
+      "key": "ruliweb-issues",
+      "source": "Ruliweb BEST 뉴스",
+      "ok": true,
+      "itemCount": 5
+    },
+    {
+      "key": "inven-issues",
+      "source": "Inven 주요뉴스",
+      "ok": true,
+      "itemCount": 5
     }
   ]
 }
