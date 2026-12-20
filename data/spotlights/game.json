@@ -3,7 +3,7 @@
   "type": "free-games-and-issues",
   "source": "Epic Games Store + Ruliweb BEST 뉴스 + Inven 주요뉴스",
   "sourceMode": "official-store-api+html",
-  "lastUpdatedAt": "2026-12-20T16:55:47.450Z",
+  "lastUpdatedAt": "2026-12-20T21:09:18.437Z",
   "title": "에픽게임즈 이주의 무료게임",
   "description": "Epic Games Store KR 무료 배포와 루리웹·인벤 인기 게임 이슈를 함께 보여줍니다.",
   "sourceUrl": "https://store.epicgames.com/ko/free-games",
@@ -46,9 +46,9 @@
           "meta": "댓글 3"
         },
         {
-          "title": "㈜카카오게임즈 ‘패스 오브 엑자일 2’, 글로벌 동시 접속자 95만 8천 명 기록",
-          "url": "https://bbs.ruliweb.com/news/read/233333",
-          "meta": "댓글 13"
+          "title": "눈에 띄는 아트 그리고 위치 퍼즐과 SRPG의 만남, '정크아크'",
+          "url": "https://bbs.ruliweb.com/news/read/233599",
+          "meta": "댓글 3"
         }
       ]
     },
@@ -58,29 +58,29 @@
       "sourceUrl": "https://www.inven.co.kr/webzine/news/?hotnews=1",
       "items": [
         {
+          "title": "비슷한 구도 속 뺏고 빼앗는 접전, 27차 공성 주요 이슈",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324796",
+          "meta": "리니지 클래식 · 6시간 전"
+        },
+        {
+          "title": "슈퍼전트, DK 논란에 \"충분한 논의 후 계약\"",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324795",
+          "meta": "리그 오브 레전드 · 7시간 전"
+        },
+        {
           "title": "증폭 재검토부터 계정 귀속 아이템까지, 던파 DDC 3부 파밍 이야기",
           "url": "https://www.inven.co.kr/webzine/news/?news=324791",
-          "meta": "던전 앤 파이터 · 2시간 전"
+          "meta": "던전 앤 파이터 · 12시간 전"
         },
         {
           "title": "제국기사 및 결투장 개편의 배경은? 던파 DDC 2부 캐릭터편",
           "url": "https://www.inven.co.kr/webzine/news/?news=324790",
-          "meta": "던전 앤 파이터 · 6시간 전"
+          "meta": "던전 앤 파이터 · 16시간 전"
         },
         {
           "title": "무극의 패왕 태오 온다! 2026 세븐나이츠 페스티벌 요약",
           "url": "https://www.inven.co.kr/webzine/news/?news=324786",
           "meta": "세븐나이츠 리버스 · 2026-12-19"
-        },
-        {
-          "title": "지혜의 틈새는 무슨 던전? 던파 DDC의 네 가지 이야기",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324781",
-          "meta": "던전 앤 파이터 · 2026-12-19"
-        },
-        {
-          "title": "『만해!』 던파, ‘블리치 천년혈전편’과 컬래버레이션 예고",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324772",
-          "meta": "던전 앤 파이터 · 2026-12-18"
         }
       ]
     }
@@ -93,10 +93,16 @@
       "itemCount": 1
     },
     {
-      "key": "game-issues",
-      "source": "Ruliweb BEST 뉴스 + Inven 주요뉴스",
-      "ok": false,
-      "error": "fetch failed"
+      "key": "ruliweb-issues",
+      "source": "Ruliweb BEST 뉴스",
+      "ok": true,
+      "itemCount": 5
+    },
+    {
+      "key": "inven-issues",
+      "source": "Inven 주요뉴스",
+      "ok": true,
+      "itemCount": 5
     }
   ]
 }

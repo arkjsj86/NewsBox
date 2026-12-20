@@ -3,9 +3,9 @@
   "sourceMode": "korean-rss",
   "sourceProvider": "rss+lolesports+googletrends+epicgames+ruliweb+inven+unity+youtube",
   "contentLocale": "ko-KR",
-  "lastUpdatedAt": "2026-12-20T16:55:47.450Z",
+  "lastUpdatedAt": "2026-12-20T21:09:18.437Z",
   "tabCount": 5,
-  "totalArticleCount": 74,
+  "totalArticleCount": 79,
   "availableTabs": [
     "ai",
     "game",
@@ -25,13 +25,18 @@
     "unityVideoLimit": 2
   },
   "feedCount": 8,
-  "successfulFeedCount": 6,
-  "failedFeedCount": 2,
+  "successfulFeedCount": 8,
+  "failedFeedCount": 0,
   "successfulFeeds": [
     {
       "key": "itworld-kr",
       "source": "ITWorld Korea",
       "itemCount": 9
+    },
+    {
+      "key": "etnews-games",
+      "source": "전자신문 게임",
+      "itemCount": 30
     },
     {
       "key": "gameinsight-all",
@@ -57,20 +62,14 @@
       "key": "newsis-entertainment",
       "source": "뉴시스 연예",
       "itemCount": 30
-    }
-  ],
-  "failedFeeds": [
-    {
-      "key": "etnews-games",
-      "source": "전자신문 게임",
-      "error": "fetch failed"
     },
     {
       "key": "sportsdonga-entertainment",
       "source": "스포츠동아 엔터테인먼트",
-      "error": "The operation was aborted due to timeout"
+      "itemCount": 30
     }
   ],
+  "failedFeeds": [],
   "spotlightCount": 4,
   "spotlights": [
     {
