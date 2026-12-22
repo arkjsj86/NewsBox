@@ -3,20 +3,20 @@
   "type": "free-games-and-issues",
   "source": "Epic Games Store + Ruliweb BEST 뉴스 + Inven 주요뉴스",
   "sourceMode": "official-store-api+html",
-  "lastUpdatedAt": "2026-12-22T13:35:07.241Z",
+  "lastUpdatedAt": "2026-12-22T20:41:30.336Z",
   "title": "에픽게임즈 이주의 무료게임",
   "description": "Epic Games Store KR 무료 배포와 루리웹·인벤 인기 게임 이슈를 함께 보여줍니다.",
   "sourceUrl": "https://store.epicgames.com/ko/free-games",
   "itemCount": 1,
   "offers": [
     {
-      "id": "81a75596086e4f83892d91474be74590",
-      "title": "Graveyard Keeper",
+      "id": "b2472cbf4aba450cb3b11381e23636a8",
+      "title": "Dungeon Clawler",
       "seller": "Epic Dev Test Account",
-      "url": "https://store.epicgames.com/ko/p/graveyard-keeper-fa5116",
-      "imageUrl": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-hmbzj.png",
+      "url": "https://store.epicgames.com/ko/p/dungeon-clawler-e9f16f",
+      "imageUrl": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-15ivd.png",
       "originalPriceLabel": "0",
-      "freeUntil": "2026-12-21T16:00:00.000Z"
+      "freeUntil": "2026-12-23T16:00:00.000Z"
     }
   ],
   "issues": {
@@ -60,27 +60,27 @@
         {
           "title": "넥슨재단, 대구에 단풍잎 놀이터 4호 조성",
           "url": "https://www.inven.co.kr/webzine/news/?news=324860",
-          "meta": "5시간 전"
+          "meta": "12시간 전"
         },
         {
           "title": "넷마블, '일곱 개의 대죄: 오리진' 23일 공식 방송",
           "url": "https://www.inven.co.kr/webzine/news/?news=324866",
-          "meta": "일곱 개의 대죄:오리진 · 5시간 전"
+          "meta": "일곱 개의 대죄:오리진 · 12시간 전"
         },
         {
           "title": "LCK \"디플러스 기아 사태, 미지급금 우선 해소 추진\"",
           "url": "https://www.inven.co.kr/webzine/news/?news=324868",
-          "meta": "리그 오브 레전드 · 5시간 전"
+          "meta": "리그 오브 레전드 · 12시간 전"
         },
         {
           "title": "네이트, 웹 콘텐츠 플랫폼 '네이트 메이커스' 오픈",
           "url": "https://www.inven.co.kr/webzine/news/?news=324867",
-          "meta": "5시간 전"
+          "meta": "13시간 전"
         },
         {
           "title": "펄어비스, 1000억원 규모 자사주 300만주 소각",
           "url": "https://www.inven.co.kr/webzine/news/?news=324864",
-          "meta": "7시간 전"
+          "meta": "14시간 전"
         }
       ]
     }
@@ -89,8 +89,8 @@
     {
       "key": "epic-free-games",
       "source": "Epic Games Store",
-      "ok": false,
-      "error": "Epic free games payload did not contain active free games."
+      "ok": true,
+      "itemCount": 1
     },
     {
       "key": "ruliweb-issues",
