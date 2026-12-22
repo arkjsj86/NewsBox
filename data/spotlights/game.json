@@ -3,7 +3,7 @@
   "type": "free-games-and-issues",
   "source": "Epic Games Store + Ruliweb BEST 뉴스 + Inven 주요뉴스",
   "sourceMode": "official-store-api+html",
-  "lastUpdatedAt": "2026-12-21T22:24:00.634Z",
+  "lastUpdatedAt": "2026-12-22T05:45:46.381Z",
   "title": "에픽게임즈 이주의 무료게임",
   "description": "Epic Games Store KR 무료 배포와 루리웹·인벤 인기 게임 이슈를 함께 보여줍니다.",
   "sourceUrl": "https://store.epicgames.com/ko/free-games",
@@ -28,12 +28,12 @@
         {
           "title": "‘던전앤파이터’ 제국 전쟁, 신규 전직부터 역작 장비·로터스 레이드·블리치 콜라보까지",
           "url": "https://bbs.ruliweb.com/news/read/233608",
-          "meta": "댓글 11"
+          "meta": "댓글 13"
         },
         {
           "title": "눈에 띄는 아트 그리고 위치 퍼즐과 SRPG의 만남, '정크아크'",
           "url": "https://bbs.ruliweb.com/news/read/233599",
-          "meta": "댓글 4"
+          "meta": "댓글 5"
         },
         {
           "title": "카렌에게도 목소리가, '프린세스 메이커 : 에언의 아이들' 한국어 및 일어 음성 추가",
@@ -48,7 +48,7 @@
         {
           "title": "㈜엔씨 ‘김택진’ 창업자 중심 ‘단독대표제로 전환’",
           "url": "https://bbs.ruliweb.com/news/read/233565",
-          "meta": "댓글 17"
+          "meta": "댓글 18"
         }
       ]
     },
@@ -58,29 +58,29 @@
       "sourceUrl": "https://www.inven.co.kr/webzine/news/?hotnews=1",
       "items": [
         {
-          "title": "대저택부터 테마파크까지, 아이온2 인벤 하우징 모아보기",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324837",
-          "meta": "아이온2 · 5시간 전"
+          "title": "김승수 의원, 중소게임사·이용자 권익 보호 토론회 29일 개최",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324855",
+          "meta": "3시간 전"
         },
         {
-          "title": "넥슨, 대한축구협회와 2030년까지 파트너십 연장",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324845",
-          "meta": "넥슨 · 6시간 전"
+          "title": "2027 찾아가는 게임문화교실, 참가 기관 모집",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324853",
+          "meta": "4시간 전"
         },
         {
-          "title": "더블유게임즈, 공개매수 최소 응모조건 90%로",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324844",
-          "meta": "6시간 전"
+          "title": "넥슨, 게임 20종서 크리스마스 이벤트 진행",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324851",
+          "meta": "4시간 전"
         },
         {
-          "title": "나이트 크로우, 이용자 초청 행사 마무리",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324843",
-          "meta": "나이트 크로우 · 6시간 전"
+          "title": "네오위즈, 게임 12종 스팀 겨울 프로모션 진행",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324850",
+          "meta": "4시간 전"
         },
         {
-          "title": "MSI, MEG 프레스티지 에디션 재판매",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324841",
-          "meta": "6시간 전"
+          "title": "넥슨게임즈, 2년 연속 영케어러 지원 기부",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324849",
+          "meta": "4시간 전"
         }
       ]
     }
@@ -93,10 +93,16 @@
       "error": "Epic free games payload did not contain active free games."
     },
     {
-      "key": "game-issues",
-      "source": "Ruliweb BEST 뉴스 + Inven 주요뉴스",
-      "ok": false,
-      "error": "fetch failed"
+      "key": "ruliweb-issues",
+      "source": "Ruliweb BEST 뉴스",
+      "ok": true,
+      "itemCount": 5
+    },
+    {
+      "key": "inven-issues",
+      "source": "Inven 주요뉴스",
+      "ok": true,
+      "itemCount": 5
     }
   ]
 }
