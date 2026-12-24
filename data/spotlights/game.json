@@ -3,7 +3,7 @@
   "type": "free-games-and-issues",
   "source": "Epic Games Store + Ruliweb BEST 뉴스 + Inven 주요뉴스",
   "sourceMode": "official-store-api+html",
-  "lastUpdatedAt": "2026-12-23T18:43:52.345Z",
+  "lastUpdatedAt": "2026-12-24T01:11:34.430Z",
   "title": "에픽게임즈 이주의 무료게임",
   "description": "Epic Games Store KR 무료 배포와 루리웹·인벤 인기 게임 이슈를 함께 보여줍니다.",
   "sourceUrl": "https://store.epicgames.com/ko/free-games",
@@ -36,19 +36,19 @@
           "meta": "댓글 5"
         },
         {
-          "title": "카렌에게도 목소리가, '프린세스 메이커 : 에언의 아이들' 한국어 및 일어 음성 추가",
-          "url": "https://bbs.ruliweb.com/news/read/233403",
-          "meta": "댓글 9"
-        },
-        {
-          "title": "'쵸비' 5개 부문 수상, 2026 LCK 어워드 시상식",
-          "url": "https://bbs.ruliweb.com/news/read/233469",
-          "meta": "댓글 4"
-        },
-        {
           "title": "㈜엔씨 ‘김택진’ 창업자 중심 ‘단독대표제로 전환’",
           "url": "https://bbs.ruliweb.com/news/read/233565",
-          "meta": "댓글 19"
+          "meta": "댓글 20"
+        },
+        {
+          "title": "‘로스트아크’ 2부, 트레이서의 등장과 새로운 대륙·성장 개편·신 레이드까지",
+          "url": "https://bbs.ruliweb.com/news/read/233613",
+          "meta": "댓글 12"
+        },
+        {
+          "title": "온세상이 지에엥이다, '2026 던파 페스티벌' 풍경",
+          "url": "https://bbs.ruliweb.com/news/read/233616",
+          "meta": "댓글 25"
         }
       ]
     },
@@ -58,29 +58,29 @@
       "sourceUrl": "https://www.inven.co.kr/webzine/news/?hotnews=1",
       "items": [
         {
-          "title": "스마일게이트, 연말 임직원 정서 돌봄 프로그램 운영",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324879",
-          "meta": "12분 전"
+          "title": "넷마블, '일곱 개의 대죄: Origin' 브랜드 사이트 오픈",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324930",
+          "meta": "일곱 개의 대죄:오리진 · 21분 전"
         },
         {
-          "title": "엠게임 온라인 게임 5종, 연말 시즌 이벤트 진행",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324878",
-          "meta": "13분 전"
+          "title": "이터널 리턴, DJMAX RESPECT V와 협업",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324929",
+          "meta": "이터널 리턴 · 22분 전"
         },
         {
-          "title": "서린씨앤아이, 다이나믹 비전 프로 수랭 쿨러 2종 출시",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324877",
-          "meta": "15분 전"
+          "title": "500대 500 전투, '삼국지: 난세격전' 사전예약 24일 시작",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324928",
+          "meta": "삼국지: 난세격전 · 23분 전"
         },
         {
-          "title": "와디즈가 꼽은 2027년 펀딩 5대 트렌드는?",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324875",
-          "meta": "18분 전"
+          "title": "소울 스트라이크, 세 번째 둠스데이 보스 추가",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324927",
+          "meta": "소울스트라이크 · 27분 전"
         },
         {
-          "title": "마블 퓨처파이트, '어벤져스: 둠스데이' 파트 1 업데이트",
-          "url": "https://www.inven.co.kr/webzine/news/?news=324874",
-          "meta": "19분 전"
+          "title": "웹젠, PC·모바일 게임 3종 크리스마스 이벤트",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324926",
+          "meta": "28분 전"
         }
       ]
     }
@@ -93,10 +93,16 @@
       "itemCount": 1
     },
     {
-      "key": "game-issues",
-      "source": "Ruliweb BEST 뉴스 + Inven 주요뉴스",
-      "ok": false,
-      "error": "fetch failed"
+      "key": "ruliweb-issues",
+      "source": "Ruliweb BEST 뉴스",
+      "ok": true,
+      "itemCount": 5
+    },
+    {
+      "key": "inven-issues",
+      "source": "Inven 주요뉴스",
+      "ok": true,
+      "itemCount": 5
     }
   ]
 }
