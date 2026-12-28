@@ -7,483 +7,475 @@
   "title": "Hot Issue",
   "updatedLabel": "Google Trends KR",
   "description": "Google Trends KR 실시간 이슈를 3시간마다 정각에 다시 불러옵니다.",
-  "lastUpdatedAt": "2026-12-28T00:38:32.477Z",
+  "lastUpdatedAt": "2026-12-28T10:54:47.110Z",
   "rankingLimit": 10,
   "historyRetentionHours": 48,
-  "itemCount": 10,
+  "itemCount": 9,
   "items": [
     {
-      "id": "79525178decfaa31",
-      "issueKey": "현대차",
-      "issueTitle": "현대차",
-      "trendTitle": "현대차",
-      "approxTraffic": "2000+",
-      "trafficScore": 2000,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "한화증권 \"현대차·기아, 내년 하반기부터 수익성 개선 기대\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228023300008",
-          "publishedAt": "2026-12-27T23:30:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "기아, 내년 SDV·로봇 상용화 가시성 주목…'매수'-한화",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01925366645683112",
-          "publishedAt": "2026-12-27T23:30:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "“자동차 매출 줄어도 걱정 없다?”…현대차·기아 목표가 유지된 이유 [오늘 나온 보고서]",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1224025",
-          "publishedAt": "2026-12-27T23:30:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "한화증권 \"현대차·기아, 내년 하반기부터 수익성 개선 기대\"",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261228023300008",
-        "publishedAt": "2026-12-27T23:30:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-27T23:30:00.000Z",
-      "firstSeenAt": "2026-12-28T00:38:32.477Z",
-      "lastSeenAt": "2026-12-28T00:38:32.477Z",
-      "title": "현대차",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261228023300008",
-      "rank": 1
-    },
-    {
-      "id": "f16bbaa6322e0a08",
-      "issueKey": "갑질",
-      "issueTitle": "갑질",
-      "trendTitle": "갑질",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "\"회사 허락 없이 집 나가지 마\"…괴롭힘 신고에 돌아온 공문",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910200",
-          "publishedAt": "2026-12-27T23:20:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "DL이앤씨 '아킬레스건' 된 플랜트사업…대표가 직접 챙긴다",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451338",
-          "publishedAt": "2026-12-27T23:20:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "'갑질' 이해욱 DL 회장, 이사회서 사과‥노조, 경찰 고소 예정",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10003140_36918.html",
-          "publishedAt": "2026-12-27T23:20:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "'갑질' 이해욱 DL 회장, 이사회서 사과‥노조, 경찰 고소 예정",
-        "source": "MBC 뉴스",
-        "url": "https://imnews.imbc.com/news/2026/society/article/10003140_36918.html",
-        "publishedAt": "2026-12-27T23:20:00.000Z",
-        "relevanceScore": 1
-      },
-      "publishedAt": "2026-12-27T23:20:00.000Z",
-      "firstSeenAt": "2026-12-28T00:38:32.477Z",
-      "lastSeenAt": "2026-12-28T00:38:32.477Z",
-      "title": "갑질",
-      "source": "MBC 뉴스",
-      "url": "https://imnews.imbc.com/news/2026/society/article/10003140_36918.html",
-      "rank": 2
-    },
-    {
-      "id": "5911148c315b1673",
-      "issueKey": "유학생",
-      "issueTitle": "유학생",
-      "trendTitle": "유학생",
-      "approxTraffic": "500+",
-      "trafficScore": 500,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "베트남 유학생 7명 가르쳤는데…속 타는 지방대의 현실",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026122741691",
-          "publishedAt": "2026-12-27T23:10:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "이틀 걸릴 일을 반나절에…베트남 유학생 인턴의 힘",
-          "source": "글로벌 비즈 뉴스",
-          "url": "https://www.gbnews.kr/news/articleView.html?idxno=89119",
-          "publishedAt": "2026-12-27T23:10:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "국적 다르지만 영락없는 ‘부산 사람’…지역에 뿌리내린 그들 [유학생 36만, 그들의 ‘코리안 드림’]",
-          "source": "헤럴드경제",
-          "url": "https://biz.heraldcorp.com/article/10978441",
-          "publishedAt": "2026-12-27T23:10:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "베트남 유학생 7명 가르쳤는데…속 타는 지방대의 현실",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/2026122741691",
-        "publishedAt": "2026-12-27T23:10:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-27T23:10:00.000Z",
-      "firstSeenAt": "2026-12-28T00:38:32.477Z",
-      "lastSeenAt": "2026-12-28T00:38:32.477Z",
-      "title": "유학생",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122741691",
-      "rank": 3
-    },
-    {
-      "id": "a60621677dc798db",
-      "issueKey": "대구",
-      "issueTitle": "대구",
-      "trendTitle": "대구날씨",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "대구·경북 출근길 눈…곳곳 '거북이 운행'에 시민들 불편",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228026100053",
-          "publishedAt": "2026-12-27T23:10:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "경북 칠곡에 대설주의보…포항 등 4곳 건조주의보 유지",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228030200527",
-          "publishedAt": "2026-12-27T23:10:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "소복이 쌓인 눈",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/photos/8283112",
-          "publishedAt": "2026-12-27T23:10:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "대구·경북 출근길 눈…곳곳 '거북이 운행'에 시민들 불편",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261228026100053",
-        "publishedAt": "2026-12-27T23:10:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-27T23:10:00.000Z",
-      "firstSeenAt": "2026-12-28T00:38:32.477Z",
-      "lastSeenAt": "2026-12-28T00:38:32.477Z",
-      "title": "대구",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261228026100053",
-      "rank": 4
-    },
-    {
-      "id": "7560bd143a80a216",
-      "issueKey": "권상우",
-      "issueTitle": "권상우",
-      "trendTitle": "권상우",
+      "id": "be7c4c17cec33692",
+      "issueKey": "여운국",
+      "issueTitle": "여운국",
+      "trendTitle": "여운국",
       "approxTraffic": "1000+",
       "trafficScore": 1000,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "권상우, 430억 성수동 건물 유기견 위해 무료로 내줬다",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20261228/135273553/1",
-          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "title": "검찰총장 후보에 이정현·박철우·여운국·성창익‥검사 2명·판사 출신 2명",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003663_36918.html",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "권상우, 아내 손태영 부탁에…430억 성수동 건물 공짜로 빌려줬다",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12243881",
-          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "title": "李정부 첫 공소청 수장 후보군 추천",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0900&amp;key=20261229.22004009266",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "권상우♥손태영, 430억 추산 성수동 부지에 유기견 입양 행사…대관료 0원",
-          "source": "스포츠서울",
-          "url": "https://www.sportsseoul.com/news/read/1659011",
-          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "title": "이재명 정부 첫 검찰총장 후보자로 이정현·박철우·여운국·성창익",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612281740011",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "권상우, 430억 성수동 건물 유기견 위해 무료로 내줬다",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Culture/article/all/20261228/135273553/1",
-        "publishedAt": "2026-12-27T23:00:00.000Z",
+        "title": "검찰총장 후보에 이정현·박철우·여운국·성창익‥검사 2명·판사 출신 2명",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/news/2026/society/article/10003663_36918.html",
+        "publishedAt": "2026-12-28T09:30:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-27T23:00:00.000Z",
-      "firstSeenAt": "2026-12-28T00:38:32.477Z",
-      "lastSeenAt": "2026-12-28T00:38:32.477Z",
-      "title": "권상우",
-      "source": "동아일보",
-      "url": "https://www.donga.com/news/Culture/article/all/20261228/135273553/1",
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "여운국",
+      "source": "MBC 뉴스",
+      "url": "https://imnews.imbc.com/news/2026/society/article/10003663_36918.html",
+      "rank": 1
+    },
+    {
+      "id": "77e162b7b7d187dd",
+      "issueKey": "점주",
+      "issueTitle": "점주",
+      "trendTitle": "점주",
+      "approxTraffic": "1000+",
+      "trafficScore": 1000,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "CU 점주·근무자 4만8천명 개인정보 유출…이달 들어 두 번째(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228055151030",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "[단독] 고객정보 털려 128억 과징금 맞았는데…GS25, 이번엔 점주 정보 샜다",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/business/12244213",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "BGF리테일, 점포 관리 앱 'CU스쿨' 개인정보유출…점주·근무자 4만8469명",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261228000203",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "CU 점주·근무자 4만8천명 개인정보 유출…이달 들어 두 번째(종합)",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261228055151030",
+        "publishedAt": "2026-12-28T09:30:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "점주",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228055151030",
+      "rank": 2
+    },
+    {
+      "id": "66ca6c82513a79a6",
+      "issueKey": "준장",
+      "issueTitle": "준장",
+      "trendTitle": "준장",
+      "approxTraffic": "500+",
+      "trafficScore": 500,
+      "relevanceScore": 2,
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "title": "[단독] 육군 준장 심사위원 3개반, 특정 출신은 '절반 이하'",
+          "source": "OBS경인TV",
+          "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548428",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "육군 장성 진급 인사 앞두고 준장 심사위원 '육사 2·비육사 3' 편성…ROTC 배출 확대 주목",
+          "source": "ROTC뉴스",
+          "url": "https://rotcnews.co.kr/View.aspx?No=4376038",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "[단독] 육군 준장 심사위원 3개반, 특정 출신은 '절반 이하'",
+        "source": "OBS경인TV",
+        "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548428",
+        "publishedAt": "2026-12-28T09:30:00.000Z",
+        "relevanceScore": 2
+      },
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "준장",
+      "source": "OBS경인TV",
+      "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548428",
+      "rank": 3
+    },
+    {
+      "id": "f2c48344ef1d8b2a",
+      "issueKey": "노종면",
+      "issueTitle": "노종면",
+      "trendTitle": "노종면",
+      "approxTraffic": "100+",
+      "trafficScore": 100,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "노종면 \"李 파기환송 때‥판사 탄핵해 손발 묶자는 얘기 나와\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10003618_36911.html",
+          "publishedAt": "2026-12-28T09:10:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "與, 李 재판 막으려 고법 판사 탄핵까지 논의 했다 … \"판사 '손발' 묶어야\"",
+          "source": "뉴데일리",
+          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850140.html",
+          "publishedAt": "2026-12-28T09:10:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "노종면 “이재명 파기환송 당시 ‘고법 판사 탄핵’ 당내 주장도”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8749737",
+          "publishedAt": "2026-12-28T09:10:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "노종면 \"李 파기환송 때‥판사 탄핵해 손발 묶자는 얘기 나와\"",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/news/2026/politics/article/10003618_36911.html",
+        "publishedAt": "2026-12-28T09:10:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-28T09:10:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "노종면",
+      "source": "MBC 뉴스",
+      "url": "https://imnews.imbc.com/news/2026/politics/article/10003618_36911.html",
+      "rank": 4
+    },
+    {
+      "id": "786654ea0521c8b5",
+      "issueKey": "정치적 메시지",
+      "issueTitle": "정치적 메시지",
+      "trendTitle": "장동혁",
+      "approxTraffic": "500+",
+      "trafficScore": 500,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "[단독] 여당 최고위서 “탄핵소추·법률대리인단, 정치적 메시지·SNS 자제해야”…여론전 속 내부 단속",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612281728001",
+          "publishedAt": "2026-12-28T08:40:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "190㎞ 도보행진 마친 장동혁 “헌재, 권력 눈치 보지 말아야”",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&amp;key=20261229.22005009160",
+          "publishedAt": "2026-12-28T08:40:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "여 ‘쓴소리 경청’·야 ‘장외 집회’…조희대 탄핵 총력 여론전",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749751",
+          "publishedAt": "2026-12-28T08:40:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "[단독] 여당 최고위서 “탄핵소추·법률대리인단, 정치적 메시지·SNS 자제해야”…여론전 속 내부 단속",
+        "source": "경향신문",
+        "url": "https://www.khan.co.kr/article/202612281728001",
+        "publishedAt": "2026-12-28T08:40:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-28T08:40:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "정치적 메시지",
+      "source": "경향신문",
+      "url": "https://www.khan.co.kr/article/202612281728001",
       "rank": 5
     },
     {
-      "id": "6787432b272a033c",
-      "issueKey": "도용",
-      "issueTitle": "도용",
-      "trendTitle": "도용",
-      "approxTraffic": "100+",
-      "trafficScore": 100,
+      "id": "c771f658221e791f",
+      "issueKey": "이스라엘",
+      "issueTitle": "이스라엘",
+      "trendTitle": "이스라엘",
+      "approxTraffic": "200+",
+      "trafficScore": 200,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "유효기간 없는 '평생 신분증'…도용·위조 막을 근본 해법은 [주민등록증도 유효기간 생기나]",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612270200071488",
-          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "title": "추경호 대구광역시장, 이스라엘 신임 대사 접견...경제·문화 교류 논의",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794461",
+          "publishedAt": "2026-12-28T08:10:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "타인 신분증으로 진료·경찰 조사까지… 신원인증 개선 시급",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612271827365315",
-          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "title": "대구시·이스라엘, AI·사이버보안·반도체·바이오 기술 협력 확대 논의",
+          "source": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095834",
+          "publishedAt": "2026-12-28T08:10:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "[단독] 정부, 실물 주민등록증 유효기간 도입 검토…단계별 추진전략 마련 [주민등록증도 유효기간 생기나]",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612270119032864",
-          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "title": "사기 카르니 신임 주한 이스라엘 대사, 대구 찾아 첨단·문화 공조 모색",
+          "source": "경상매일신문",
+          "url": "https://www.ksmnews.co.kr/news/view.php?idx=635122",
+          "publishedAt": "2026-12-28T08:10:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "유효기간 없는 '평생 신분증'…도용·위조 막을 근본 해법은 [주민등록증도 유효기간 생기나]",
-        "source": "파이낸셜뉴스",
-        "url": "https://www.fnnews.com/news/202612270200071488",
-        "publishedAt": "2026-12-27T23:00:00.000Z",
+        "title": "추경호 대구광역시장, 이스라엘 신임 대사 접견...경제·문화 교류 논의",
+        "source": "국제뉴스",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794461",
+        "publishedAt": "2026-12-28T08:10:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-27T23:00:00.000Z",
-      "firstSeenAt": "2026-12-28T00:38:32.477Z",
-      "lastSeenAt": "2026-12-28T00:38:32.477Z",
-      "title": "도용",
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612270200071488",
+      "publishedAt": "2026-12-28T08:10:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "이스라엘",
+      "source": "국제뉴스",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794461",
       "rank": 6
     },
     {
-      "id": "6d6a9b049f835f5e",
-      "issueKey": "니케",
-      "issueTitle": "니케",
-      "trendTitle": "니케",
-      "approxTraffic": "100+",
-      "trafficScore": 100,
+      "id": "2e3deca948f509e4",
+      "issueKey": "강남구",
+      "issueTitle": "강남구",
+      "trendTitle": "강남구",
+      "approxTraffic": "2000+",
+      "trafficScore": 2000,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "승리의 여신: 니케, 2027년 신년 업데이트 내용 발표",
-          "source": "디스이즈게임",
-          "url": "https://www.thisisgame.com/articles/434782",
-          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "title": "고가 아파트 톱50, 47개월 만에 최대 하락",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/real_estate/2026/12/28/GEMQIAECPJBS3G2FPY4ZEC64GE/",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "니케, 27일 신년 방송 연다…새해 첫날 글로벌 일매출 313% 뛴 흥행 공식 이어갈까",
-          "source": "위키트리",
-          "url": "https://www.wikitree.co.kr/articles/1186706",
-          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "title": "[포토]서울 아파트값 상승 둔화",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04050806645683112&amp;mediaCodeNo=257",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "'승리의 여신: 니케' 홍련: 신살·라푼젤: 생츄어리, 특별한 겨울 패션으로 새해 방송 진행 확정",
-          "source": "갤러리",
-          "url": "https://gall.dcinside.com/board/view/?id=gamechosun&amp;no=3739",
-          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "title": "서울 아파트값, 3주째 내리고 전셋값은 97주째 올랐다",
+          "source": "네이버페이 머니스토리",
+          "url": "https://story.pay.naver.com/content/4272",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "승리의 여신: 니케, 2027년 신년 업데이트 내용 발표",
-        "source": "디스이즈게임",
-        "url": "https://www.thisisgame.com/articles/434782",
-        "publishedAt": "2026-12-27T23:00:00.000Z",
+        "title": "강남구",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/real_estate/2026/12/28/GEMQIAECPJBS3G2FPY4ZEC64GE/",
+        "publishedAt": "2026-12-28T08:00:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-27T23:00:00.000Z",
-      "firstSeenAt": "2026-12-28T00:38:32.477Z",
-      "lastSeenAt": "2026-12-28T00:38:32.477Z",
-      "title": "니케",
-      "source": "디스이즈게임",
-      "url": "https://www.thisisgame.com/articles/434782",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "강남구",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/economy/real_estate/2026/12/28/GEMQIAECPJBS3G2FPY4ZEC64GE/",
       "rank": 7
     },
     {
-      "id": "72d047e8dcb25f8e",
-      "issueKey": "전현무",
-      "issueTitle": "전현무",
-      "trendTitle": "전현무",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
+      "id": "cda8bf192f29e208",
+      "issueKey": "탄핵",
+      "issueTitle": "탄핵",
+      "trendTitle": "탄핵",
+      "approxTraffic": "20000+",
+      "trafficScore": 20000,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "전현무 \"대상 주기 싫으면 말하지\"…KBS 연예대상 소감에 갑론을박",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/celebrity/2026/12/27/LYPWAH5FTJCPPEFXRUMNU4QZPE/",
-          "publishedAt": "2026-12-27T22:40:00.000Z",
+          "title": "[속보] 헌법재판소 \"조희대 탄핵심판, 재판관 회피 없이 진행\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003689_36918.html",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "‘대상 후보’ 전현무, 이영표 엿 선물에 “도대체 뭐하는 짓인지” [2026 KBS 연예대상]",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/broadcasting-service/12243412",
-          "publishedAt": "2026-12-27T22:40:00.000Z",
+          "title": "[속보]헌재 “현 단계선 김상환·오영준 회피 안해...각하 없이 진행”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612281822001",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "[ET포토] 정지선, '스모키한 눈가'",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261227000159",
-          "publishedAt": "2026-12-27T22:40:00.000Z",
+          "title": "헌재 \"재판부 구성 그대로 조희대 대법원장 탄핵 사건 심판 진행\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/court_law/2026/12/28/EJHSHKUMAVFZDGA4NWV37LXVF4/",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "전현무 \"대상 주기 싫으면 말하지\"…KBS 연예대상 소감에 갑론을박",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/entertainments/celebrity/2026/12/27/LYPWAH5FTJCPPEFXRUMNU4QZPE/",
-        "publishedAt": "2026-12-27T22:40:00.000Z",
+        "title": "[속보] 헌법재판소 \"조희대 탄핵심판, 재판관 회피 없이 진행\"",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/news/2026/society/article/10003689_36918.html",
+        "publishedAt": "2026-12-28T08:00:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-27T22:40:00.000Z",
-      "firstSeenAt": "2026-12-28T00:38:32.477Z",
-      "lastSeenAt": "2026-12-28T00:38:32.477Z",
-      "title": "전현무",
-      "source": "조선일보",
-      "url": "https://www.chosun.com/entertainments/celebrity/2026/12/27/LYPWAH5FTJCPPEFXRUMNU4QZPE/",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "탄핵",
+      "source": "MBC 뉴스",
+      "url": "https://imnews.imbc.com/news/2026/society/article/10003689_36918.html",
       "rank": 8
     },
     {
-      "id": "b7f38ca122cd713f",
-      "issueKey": "치프스 대 포티나이너스",
-      "issueTitle": "치프스 대 포티나이너스",
-      "trendTitle": "치프스 대 포티나이너스",
+      "id": "e093c84c7d35ee99",
+      "issueKey": "정시성",
+      "issueTitle": "정시성",
+      "trendTitle": "정시성",
       "approxTraffic": "200+",
       "trafficScore": 200,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "Ways to Watch and Listen: 49ers vs. Chiefs | Week 16",
-          "source": "San Francisco 49ers",
-          "url": "https://www.49ers.com/news/ways-to-watch-and-listen-49ers-vs-chiefs-week-16",
-          "publishedAt": "2026-12-27T22:30:00.000Z",
+          "title": "진격의 파라타항공…대한항공 다음으로 국제선 손님 늘었다",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612271259243664",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "What Chiefs win over 49ers means for playoff picture",
-          "source": "SB Nation",
-          "url": "https://www.sbnation.com/nfl/1140970/nfl-playoff-picture-chiefs-win-patriots-loss-nfc-afc-standings",
-          "publishedAt": "2026-12-27T22:30:00.000Z",
+          "title": "파라타항공, 국제선 운항 신뢰성 ‘A+’… 취항 1년여 만에 국적사 평균 상회",
+          "source": "브릿지경제",
+          "url": "https://www.viva100.com/article/20261227500472",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "Brock Purdy and 49ers have their worst day of the season as Chiefs bounce back with a big win",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/live/49ers-chiefs-score-live-updates-highlights-stats-week-16-201134561.html",
-          "publishedAt": "2026-12-27T22:30:00.000Z",
+          "title": "파라타항공, 정시성·운항 신뢰성 입증…국제선 A+·국내선 A 등급",
+          "source": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010578",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "치프스 대 포티나이너스",
-        "source": "San Francisco 49ers",
-        "url": "https://www.49ers.com/news/ways-to-watch-and-listen-49ers-vs-chiefs-week-16",
-        "publishedAt": "2026-12-27T22:30:00.000Z",
-        "relevanceScore": 3
+        "title": "파라타항공, 정시성·운항 신뢰성 입증…국제선 A+·국내선 A 등급",
+        "source": "아시아투데이",
+        "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010578",
+        "publishedAt": "2026-12-28T08:00:00.000Z",
+        "relevanceScore": 1
       },
-      "publishedAt": "2026-12-27T22:30:00.000Z",
-      "firstSeenAt": "2026-12-28T00:38:32.477Z",
-      "lastSeenAt": "2026-12-28T00:38:32.477Z",
-      "title": "치프스 대 포티나이너스",
-      "source": "San Francisco 49ers",
-      "url": "https://www.49ers.com/news/ways-to-watch-and-listen-49ers-vs-chiefs-week-16",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "정시성",
+      "source": "아시아투데이",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010578",
       "rank": 9
-    },
-    {
-      "id": "0e535b3d3d19a80f",
-      "issueKey": "klasemen crystal palace vs arsenal",
-      "issueTitle": "klasemen crystal palace vs arsenal",
-      "trendTitle": "klasemen crystal palace vs arsenal",
-      "approxTraffic": "200+",
-      "trafficScore": 200,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "Arsenal Ditahan Crystal Palace 1-1 di Selhurst Park",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/arsenal-ditahan-crystal-palace",
-          "publishedAt": "2026-12-27T22:30:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "Hasil Pertandingan Liga Inggris: Arsenal Ditahan Imbang Crystal Palace dan Chelsea Menang",
-          "source": "penasultra.com",
-          "url": "https://penasultra.com/hasil-pertandingan-liga-inggris-arsenal-dan-chelsea/",
-          "publishedAt": "2026-12-27T22:30:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "Mikel Arteta frustrasi Arsenal tak bisa kalahkan Crystal Palace",
-          "source": "ANTARA News",
-          "url": "https://kupang.antaranews.com/berita/210707/mikel-arteta-frustrasi-arsenal-tak-bisa-kalahkan-crystal-palace",
-          "publishedAt": "2026-12-27T22:30:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "klasemen crystal palace vs arsenal",
-        "source": "cwibc.co.id",
-        "url": "https://cwibc.co.id/arsenal-ditahan-crystal-palace",
-        "publishedAt": "2026-12-27T22:30:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-27T22:30:00.000Z",
-      "firstSeenAt": "2026-12-28T00:38:32.477Z",
-      "lastSeenAt": "2026-12-28T00:38:32.477Z",
-      "title": "klasemen crystal palace vs arsenal",
-      "source": "cwibc.co.id",
-      "url": "https://cwibc.co.id/arsenal-ditahan-crystal-palace",
-      "rank": 10
     }
   ],
   "history": [
+    {
+      "id": "cda8bf192f29e208",
+      "issueKey": "탄핵",
+      "issueTitle": "탄핵",
+      "trendTitle": "탄핵",
+      "approxTraffic": "20000+",
+      "trafficScore": 20000,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "[속보] 헌법재판소 \"조희대 탄핵심판, 재판관 회피 없이 진행\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003689_36918.html",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "[속보]헌재 “현 단계선 김상환·오영준 회피 안해...각하 없이 진행”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612281822001",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "헌재 \"재판부 구성 그대로 조희대 대법원장 탄핵 사건 심판 진행\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/court_law/2026/12/28/EJHSHKUMAVFZDGA4NWV37LXVF4/",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "[속보] 헌법재판소 \"조희대 탄핵심판, 재판관 회피 없이 진행\"",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/news/2026/society/article/10003689_36918.html",
+        "publishedAt": "2026-12-28T08:00:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "탄핵",
+      "source": "MBC 뉴스",
+      "url": "https://imnews.imbc.com/news/2026/society/article/10003689_36918.html"
+    },
     {
       "id": "fdf3d841b8f2a7dd",
       "issueKey": "복싱데",
@@ -529,52 +521,6 @@
       "title": "복싱데",
       "source": "이데일리",
       "url": "https://www.edaily.co.kr/News/Read?newsId=01374326645682456&amp;mediaCodeNo=257"
-    },
-    {
-      "id": "e66d89a6380a10e5",
-      "issueKey": "수지",
-      "issueTitle": "수지",
-      "trendTitle": "수지",
-      "approxTraffic": "10000+",
-      "trafficScore": 10000,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "수지·김선호 ‘현혹’, 세월을 초월한 치명적 사랑…김선호 1인 2역 변신",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855111",
-          "publishedAt": "2026-12-25T23:20:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "[오늘 이 웹툰] 20대 얼굴을 한 70대 여인, 의문의 초상화…'현혹'",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612231737593476",
-          "publishedAt": "2026-12-25T23:20:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "[문화연예 플러스] 수지·김선호에 홀리다‥'현혹' 예고편 48시간 만에 천만 뷰",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002844_37012.html",
-          "publishedAt": "2026-12-25T23:20:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "수지·김선호 ‘현혹’, 세월을 초월한 치명적 사랑…김선호 1인 2역 변신",
-        "source": "제민일보",
-        "url": "https://www.jemin.com/news/articleView.html?idxno=855111",
-        "publishedAt": "2026-12-25T23:20:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-25T23:20:00.000Z",
-      "firstSeenAt": "2026-12-26T00:56:24.503Z",
-      "lastSeenAt": "2026-12-26T00:56:24.503Z",
-      "title": "수지",
-      "source": "제민일보",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=855111"
     },
     {
       "id": "c1e7e7504075209d",
@@ -736,50 +682,50 @@
       "url": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614"
     },
     {
-      "id": "a93c73c07eaca95e",
-      "issueKey": "오은영",
-      "issueTitle": "오은영",
-      "trendTitle": "오은영",
-      "approxTraffic": "5000+",
-      "trafficScore": 5000,
+      "id": "2e3deca948f509e4",
+      "issueKey": "강남구",
+      "issueTitle": "강남구",
+      "trendTitle": "강남구",
+      "approxTraffic": "2000+",
+      "trafficScore": 2000,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "진짜 오은영 맞나…19㎏ 감량 후 얼굴 확 갸름해졌다",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261225_0003924118",
-          "publishedAt": "2026-12-25T23:20:00.000Z",
+          "title": "고가 아파트 톱50, 47개월 만에 최대 하락",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/real_estate/2026/12/28/GEMQIAECPJBS3G2FPY4ZEC64GE/",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "'19kg 감량' 오은영, 사자머리 탈출→네티즌 \"못 알아보겠다\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MUYDCNLFMEYWGZDGGAYWIYRRGM/",
-          "publishedAt": "2026-12-25T23:20:00.000Z",
+          "title": "[포토]서울 아파트값 상승 둔화",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04050806645683112&amp;mediaCodeNo=257",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "마스크 써도 다 알아본다던 오은영, 19㎏ 빼고 사자머리까지 가리니 “오프라 윈프리인 줄”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/entertain/12243095",
-          "publishedAt": "2026-12-25T23:20:00.000Z",
+          "title": "서울 아파트값, 3주째 내리고 전셋값은 97주째 올랐다",
+          "source": "네이버페이 머니스토리",
+          "url": "https://story.pay.naver.com/content/4272",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "진짜 오은영 맞나…19㎏ 감량 후 얼굴 확 갸름해졌다",
-        "source": "뉴시스",
-        "url": "https://www.newsis.com/view/NISX20261225_0003924118",
-        "publishedAt": "2026-12-25T23:20:00.000Z",
+        "title": "강남구",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/real_estate/2026/12/28/GEMQIAECPJBS3G2FPY4ZEC64GE/",
+        "publishedAt": "2026-12-28T08:00:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-25T23:20:00.000Z",
-      "firstSeenAt": "2026-12-26T00:56:24.503Z",
-      "lastSeenAt": "2026-12-26T00:56:24.503Z",
-      "title": "오은영",
-      "source": "뉴시스",
-      "url": "https://www.newsis.com/view/NISX20261225_0003924118"
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "강남구",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/economy/real_estate/2026/12/28/GEMQIAECPJBS3G2FPY4ZEC64GE/"
     },
     {
       "id": "79525178decfaa31",
@@ -1056,6 +1002,98 @@
       "title": "울브스 대 스완지 시티",
       "source": "BBC",
       "url": "https://www.bbc.com/sport/football/live/cmrrr5l497v4t"
+    },
+    {
+      "id": "be7c4c17cec33692",
+      "issueKey": "여운국",
+      "issueTitle": "여운국",
+      "trendTitle": "여운국",
+      "approxTraffic": "1000+",
+      "trafficScore": 1000,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "검찰총장 후보에 이정현·박철우·여운국·성창익‥검사 2명·판사 출신 2명",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003663_36918.html",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "李정부 첫 공소청 수장 후보군 추천",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0900&amp;key=20261229.22004009266",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "이재명 정부 첫 검찰총장 후보자로 이정현·박철우·여운국·성창익",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612281740011",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "검찰총장 후보에 이정현·박철우·여운국·성창익‥검사 2명·판사 출신 2명",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/news/2026/society/article/10003663_36918.html",
+        "publishedAt": "2026-12-28T09:30:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "여운국",
+      "source": "MBC 뉴스",
+      "url": "https://imnews.imbc.com/news/2026/society/article/10003663_36918.html"
+    },
+    {
+      "id": "77e162b7b7d187dd",
+      "issueKey": "점주",
+      "issueTitle": "점주",
+      "trendTitle": "점주",
+      "approxTraffic": "1000+",
+      "trafficScore": 1000,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "CU 점주·근무자 4만8천명 개인정보 유출…이달 들어 두 번째(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228055151030",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "[단독] 고객정보 털려 128억 과징금 맞았는데…GS25, 이번엔 점주 정보 샜다",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/business/12244213",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "BGF리테일, 점포 관리 앱 'CU스쿨' 개인정보유출…점주·근무자 4만8469명",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261228000203",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "CU 점주·근무자 4만8천명 개인정보 유출…이달 들어 두 번째(종합)",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261228055151030",
+        "publishedAt": "2026-12-28T09:30:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "점주",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228055151030"
     },
     {
       "id": "7560bd143a80a216",
@@ -1380,96 +1418,50 @@
       "url": "https://www.megaccnews.com/news/articleView.html?idxno=27572"
     },
     {
-      "id": "5dd8429824119cb9",
-      "issueKey": "허훈",
-      "issueTitle": "허훈",
-      "trendTitle": "허훈",
-      "approxTraffic": "1000+",
-      "trafficScore": 1000,
+      "id": "786654ea0521c8b5",
+      "issueKey": "정치적 메시지",
+      "issueTitle": "정치적 메시지",
+      "trendTitle": "장동혁",
+      "approxTraffic": "500+",
+      "trafficScore": 500,
       "relevanceScore": 3,
       "articleCount": 3,
       "relatedArticles": [
         {
-          "title": "‘햄스트링 미세 파열’ 허훈, 2주간 못 나온다…이상민 감독 “허웅에게 볼 핸들러 역할도 해달라고 부탁”",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612261624003",
-          "publishedAt": "2026-12-26T07:10:00.000Z",
+          "title": "[단독] 여당 최고위서 “탄핵소추·법률대리인단, 정치적 메시지·SNS 자제해야”…여론전 속 내부 단속",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612281728001",
+          "publishedAt": "2026-12-28T08:40:00.000Z",
           "relevanceScore": 3
         },
         {
-          "title": "[수원 토크박스] “배스로 시작해 배스로 끝난다” 상대도 안다… 문경은 감독의 고민",
-          "source": "스포츠월드",
-          "url": "https://www.sportsworldi.com/newsView/20261226503640",
-          "publishedAt": "2026-12-26T07:10:00.000Z",
+          "title": "190㎞ 도보행진 마친 장동혁 “헌재, 권력 눈치 보지 말아야”",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&amp;key=20261229.22005009160",
+          "publishedAt": "2026-12-28T08:40:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "[AI프리뷰] 26일 KBL 수원 KT-KCC전, 3연패 탈출 노리는 KT",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261225000083",
-          "publishedAt": "2026-12-26T07:10:00.000Z",
+          "title": "여 ‘쓴소리 경청’·야 ‘장외 집회’…조희대 탄핵 총력 여론전",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749751",
+          "publishedAt": "2026-12-28T08:40:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "‘햄스트링 미세 파열’ 허훈, 2주간 못 나온다…이상민 감독 “허웅에게 볼 핸들러 역할도 해달라고 부탁”",
-        "source": "스포츠경향",
-        "url": "https://sports.khan.co.kr/article/202612261624003",
-        "publishedAt": "2026-12-26T07:10:00.000Z",
+        "title": "[단독] 여당 최고위서 “탄핵소추·법률대리인단, 정치적 메시지·SNS 자제해야”…여론전 속 내부 단속",
+        "source": "경향신문",
+        "url": "https://www.khan.co.kr/article/202612281728001",
+        "publishedAt": "2026-12-28T08:40:00.000Z",
         "relevanceScore": 3
       },
-      "publishedAt": "2026-12-26T07:10:00.000Z",
-      "firstSeenAt": "2026-12-26T09:28:31.071Z",
-      "lastSeenAt": "2026-12-26T09:28:31.071Z",
-      "title": "허훈",
-      "source": "스포츠경향",
-      "url": "https://sports.khan.co.kr/article/202612261624003"
-    },
-    {
-      "id": "043c0318798fa2a3",
-      "issueKey": "안유진",
-      "issueTitle": "안유진",
-      "trendTitle": "안유진",
-      "approxTraffic": "1000+",
-      "trafficScore": 1000,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "아이브 안유진, 생방송 중 눈에 ‘레이저 테러’ 의혹…팬들 분노",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12242829",
-          "publishedAt": "2026-12-25T23:10:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "안유진 눈가에 선명한 붉은 점…축구장서도 징계받은 '레이저 테러' 의혹",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GE2TSYTGMZTDCZTCMEZTMYJRGY/",
-          "publishedAt": "2026-12-25T23:10:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "안유진, 레이저포인터 테러 당해…생방송에 그대로 노출",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261225_0003923943",
-          "publishedAt": "2026-12-25T23:10:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "아이브 안유진, 생방송 중 눈에 ‘레이저 테러’ 의혹…팬들 분노",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/hot-issues/12242829",
-        "publishedAt": "2026-12-25T23:10:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-25T23:10:00.000Z",
-      "firstSeenAt": "2026-12-26T00:56:24.503Z",
-      "lastSeenAt": "2026-12-26T00:56:24.503Z",
-      "title": "안유진",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/hot-issues/12242829"
+      "publishedAt": "2026-12-28T08:40:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "정치적 메시지",
+      "source": "경향신문",
+      "url": "https://www.khan.co.kr/article/202612281728001"
     },
     {
       "id": "5911148c315b1673",
@@ -1932,234 +1924,43 @@
       "url": "https://news.jtbc.co.kr/article/NB12334916"
     },
     {
-      "id": "5ffa4fb68ee3de6a",
-      "issueKey": "스트레이 키즈",
-      "issueTitle": "스트레이 키즈",
-      "trendTitle": "스트레이 키즈",
+      "id": "66ca6c82513a79a6",
+      "issueKey": "준장",
+      "issueTitle": "준장",
+      "trendTitle": "준장",
       "approxTraffic": "500+",
       "trafficScore": 500,
-      "relevanceScore": 3,
-      "articleCount": 3,
+      "relevanceScore": 2,
+      "articleCount": 2,
       "relatedArticles": [
         {
-          "title": "새해에도 글로벌 인기…'K팝 아이돌' 해외서 새해맞이 나선다",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909336",
-          "publishedAt": "2026-12-26T07:30:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "스트레이 키즈, 크리스마스 '더 시즌즈'·'가요대전' 동시 출격",
-          "source": "싱글리스트",
-          "url": "https://www.slist.kr/news/articleView.html?idxno=792682",
-          "publishedAt": "2026-12-26T07:30:00.000Z",
+          "title": "[단독] 육군 준장 심사위원 3개반, 특정 출신은 '절반 이하'",
+          "source": "OBS경인TV",
+          "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548428",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
           "relevanceScore": 2
         },
         {
-          "title": "스트레이키즈·아이들, 미국 CNN 새해맞이 무대 선다",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612241059001",
-          "publishedAt": "2026-12-26T07:30:00.000Z",
+          "title": "육군 장성 진급 인사 앞두고 준장 심사위원 '육사 2·비육사 3' 편성…ROTC 배출 확대 주목",
+          "source": "ROTC뉴스",
+          "url": "https://rotcnews.co.kr/View.aspx?No=4376038",
+          "publishedAt": "2026-12-28T09:30:00.000Z",
           "relevanceScore": 1
         }
       ],
       "representativeArticle": {
-        "title": "스트레이 키즈, 크리스마스 '더 시즌즈'·'가요대전' 동시 출격",
-        "source": "싱글리스트",
-        "url": "https://www.slist.kr/news/articleView.html?idxno=792682",
-        "publishedAt": "2026-12-26T07:30:00.000Z",
+        "title": "[단독] 육군 준장 심사위원 3개반, 특정 출신은 '절반 이하'",
+        "source": "OBS경인TV",
+        "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548428",
+        "publishedAt": "2026-12-28T09:30:00.000Z",
         "relevanceScore": 2
       },
-      "publishedAt": "2026-12-26T07:30:00.000Z",
-      "firstSeenAt": "2026-12-26T09:28:31.071Z",
-      "lastSeenAt": "2026-12-26T09:28:31.071Z",
-      "title": "스트레이 키즈",
-      "source": "싱글리스트",
-      "url": "https://www.slist.kr/news/articleView.html?idxno=792682"
-    },
-    {
-      "id": "130871bc75054e16",
-      "issueKey": "고우림",
-      "issueTitle": "고우림",
-      "trendTitle": "고우림",
-      "approxTraffic": "500+",
-      "trafficScore": 500,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "고우림, 댄스 챌린지 도전…“아내 김연아에게 비밀로 해야 할 듯”(불후)",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/broadcasting-service/12243113",
-          "publishedAt": "2026-12-26T07:30:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "고우림·조민규, A20 LITE '미혼 & 기혼' 듀오 결성",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793299",
-          "publishedAt": "2026-12-26T07:30:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "“♥김연아에겐 비밀” 고우림, ‘우림찡’ 전격 변신 (불후)",
-          "source": "iMBC 연예",
-          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529424",
-          "publishedAt": "2026-12-26T07:30:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "고우림, 댄스 챌린지 도전…“아내 김연아에게 비밀로 해야 할 듯”(불후)",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/broadcasting-service/12243113",
-        "publishedAt": "2026-12-26T07:30:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-26T07:30:00.000Z",
-      "firstSeenAt": "2026-12-26T09:28:31.071Z",
-      "lastSeenAt": "2026-12-26T09:28:31.071Z",
-      "title": "고우림",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/broadcasting-service/12243113"
-    },
-    {
-      "id": "a4fe98b7a79f0ee0",
-      "issueKey": "김용빈",
-      "issueTitle": "김용빈",
-      "trendTitle": "김용빈",
-      "approxTraffic": "500+",
-      "trafficScore": 500,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "김용빈, 성리 꺾고 ‘트로트 천왕’ 2연패…막판 역전극",
-          "source": "전남일보|진일보",
-          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098434",
-          "publishedAt": "2026-12-26T07:00:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "트로트 4대천왕 성리·김용빈, 왕좌 놓고 최후의 격돌…더팬 2,556표 차 초접전",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=854572",
-          "publishedAt": "2026-12-26T07:00:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "김용빈, '제2대 트로트 천왕' 등극…2년 연속 정상",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261224_0003922755",
-          "publishedAt": "2026-12-26T07:00:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "김용빈, 성리 꺾고 ‘트로트 천왕’ 2연패…막판 역전극",
-        "source": "전남일보|진일보",
-        "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098434",
-        "publishedAt": "2026-12-26T07:00:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-26T07:00:00.000Z",
-      "firstSeenAt": "2026-12-26T09:28:31.071Z",
-      "lastSeenAt": "2026-12-26T09:28:31.071Z",
-      "title": "김용빈",
-      "source": "전남일보|진일보",
-      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098434"
-    },
-    {
-      "id": "c597b282778e3c88",
-      "issueKey": "인공지능",
-      "issueTitle": "인공지능",
-      "trendTitle": "인공지능",
-      "approxTraffic": "500+",
-      "trafficScore": 500,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "트럼프 '칩 통제법' 서명에 삼성전자 배당락까지[다음주 주요변수 미리보기]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612252526i",
-          "publishedAt": "2026-12-25T23:40:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "‘거부권→서명’ 돌아선 트럼프…“세부사항은 대통령에게”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8748565",
-          "publishedAt": "2026-12-25T23:40:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "반도체 죄는 美, 희토류 쥔 中… 무역휴전 살얼음",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Inter/article/all/20261226/135268349/2",
-          "publishedAt": "2026-12-25T23:40:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "인공지능",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/202612252526i",
-        "publishedAt": "2026-12-25T23:40:00.000Z",
-        "relevanceScore": 3
-      },
-      "publishedAt": "2026-12-25T23:40:00.000Z",
-      "firstSeenAt": "2026-12-26T00:56:24.503Z",
-      "lastSeenAt": "2026-12-26T00:56:24.503Z",
-      "title": "인공지능",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612252526i"
-    },
-    {
-      "id": "e9591129b5d75e90",
-      "issueKey": "신동엽",
-      "issueTitle": "신동엽",
-      "trendTitle": "신동엽",
-      "approxTraffic": "500+",
-      "trafficScore": 500,
-      "relevanceScore": 3,
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "title": "관록의 김종민·전현무vs패기의 박서진..KBS 연예대상, 오늘(26일) 진검승부 [Oh!쎈 이슈]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/GI4DKZLFGRRTSZRVGVTGENZZGI/",
-          "publishedAt": "2026-12-25T23:30:00.000Z",
-          "relevanceScore": 3
-        },
-        {
-          "title": "[트롯돋보기] 신동엽·전현무와 어깨 나란히…‘KBS 연예대상’, 박서진이 써 내려갈 기분 좋은 반란",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/entertain/12243078",
-          "publishedAt": "2026-12-25T23:30:00.000Z",
-          "relevanceScore": 2
-        },
-        {
-          "title": "이찬원, KBS 연예대상 초청장 공개…40주년 시상식 참석 예고",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=854944",
-          "publishedAt": "2026-12-25T23:30:00.000Z",
-          "relevanceScore": 1
-        }
-      ],
-      "representativeArticle": {
-        "title": "[트롯돋보기] 신동엽·전현무와 어깨 나란히…‘KBS 연예대상’, 박서진이 써 내려갈 기분 좋은 반란",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/entertain/12243078",
-        "publishedAt": "2026-12-25T23:30:00.000Z",
-        "relevanceScore": 2
-      },
-      "publishedAt": "2026-12-25T23:30:00.000Z",
-      "firstSeenAt": "2026-12-26T00:56:24.503Z",
-      "lastSeenAt": "2026-12-26T00:56:24.503Z",
-      "title": "신동엽",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/entertain/12243078"
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "준장",
+      "source": "OBS경인TV",
+      "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548428"
     },
     {
       "id": "c37ae69da5945a5b",
@@ -2192,6 +1993,98 @@
       "title": "셀틱 대 머더웰",
       "source": "懂球帝",
       "url": "https://m.dongqiudi.com/ko/news/523615"
+    },
+    {
+      "id": "c771f658221e791f",
+      "issueKey": "이스라엘",
+      "issueTitle": "이스라엘",
+      "trendTitle": "이스라엘",
+      "approxTraffic": "200+",
+      "trafficScore": 200,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "추경호 대구광역시장, 이스라엘 신임 대사 접견...경제·문화 교류 논의",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794461",
+          "publishedAt": "2026-12-28T08:10:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "대구시·이스라엘, AI·사이버보안·반도체·바이오 기술 협력 확대 논의",
+          "source": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095834",
+          "publishedAt": "2026-12-28T08:10:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "사기 카르니 신임 주한 이스라엘 대사, 대구 찾아 첨단·문화 공조 모색",
+          "source": "경상매일신문",
+          "url": "https://www.ksmnews.co.kr/news/view.php?idx=635122",
+          "publishedAt": "2026-12-28T08:10:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "추경호 대구광역시장, 이스라엘 신임 대사 접견...경제·문화 교류 논의",
+        "source": "국제뉴스",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794461",
+        "publishedAt": "2026-12-28T08:10:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-28T08:10:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "이스라엘",
+      "source": "국제뉴스",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794461"
+    },
+    {
+      "id": "e093c84c7d35ee99",
+      "issueKey": "정시성",
+      "issueTitle": "정시성",
+      "trendTitle": "정시성",
+      "approxTraffic": "200+",
+      "trafficScore": 200,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "진격의 파라타항공…대한항공 다음으로 국제선 손님 늘었다",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612271259243664",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "파라타항공, 국제선 운항 신뢰성 ‘A+’… 취항 1년여 만에 국적사 평균 상회",
+          "source": "브릿지경제",
+          "url": "https://www.viva100.com/article/20261227500472",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "파라타항공, 정시성·운항 신뢰성 입증…국제선 A+·국내선 A 등급",
+          "source": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010578",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "파라타항공, 정시성·운항 신뢰성 입증…국제선 A+·국내선 A 등급",
+        "source": "아시아투데이",
+        "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010578",
+        "publishedAt": "2026-12-28T08:00:00.000Z",
+        "relevanceScore": 1
+      },
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "정시성",
+      "source": "아시아투데이",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010578"
     },
     {
       "id": "f16bbaa6322e0a08",
@@ -2330,6 +2223,52 @@
       "title": "전현무",
       "source": "조선일보",
       "url": "https://www.chosun.com/entertainments/celebrity/2026/12/27/LYPWAH5FTJCPPEFXRUMNU4QZPE/"
+    },
+    {
+      "id": "f2c48344ef1d8b2a",
+      "issueKey": "노종면",
+      "issueTitle": "노종면",
+      "trendTitle": "노종면",
+      "approxTraffic": "100+",
+      "trafficScore": 100,
+      "relevanceScore": 3,
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "title": "노종면 \"李 파기환송 때‥판사 탄핵해 손발 묶자는 얘기 나와\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10003618_36911.html",
+          "publishedAt": "2026-12-28T09:10:00.000Z",
+          "relevanceScore": 3
+        },
+        {
+          "title": "與, 李 재판 막으려 고법 판사 탄핵까지 논의 했다 … \"판사 '손발' 묶어야\"",
+          "source": "뉴데일리",
+          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850140.html",
+          "publishedAt": "2026-12-28T09:10:00.000Z",
+          "relevanceScore": 2
+        },
+        {
+          "title": "노종면 “이재명 파기환송 당시 ‘고법 판사 탄핵’ 당내 주장도”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8749737",
+          "publishedAt": "2026-12-28T09:10:00.000Z",
+          "relevanceScore": 1
+        }
+      ],
+      "representativeArticle": {
+        "title": "노종면 \"李 파기환송 때‥판사 탄핵해 손발 묶자는 얘기 나와\"",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/news/2026/politics/article/10003618_36911.html",
+        "publishedAt": "2026-12-28T09:10:00.000Z",
+        "relevanceScore": 3
+      },
+      "publishedAt": "2026-12-28T09:10:00.000Z",
+      "firstSeenAt": "2026-12-28T10:54:47.110Z",
+      "lastSeenAt": "2026-12-28T10:54:47.110Z",
+      "title": "노종면",
+      "source": "MBC 뉴스",
+      "url": "https://imnews.imbc.com/news/2026/politics/article/10003618_36911.html"
     }
   ]
 }
