@@ -3,7 +3,7 @@
   "type": "release-and-videos",
   "source": "Unity Releases + Unity Korea YouTube",
   "sourceMode": "official-release+youtube-rss",
-  "lastUpdatedAt": "2026-12-29T06:07:41.177Z",
+  "lastUpdatedAt": "2026-12-29T16:58:09.013Z",
   "title": "Unity Latest Release",
   "description": "최신 Unity 릴리스와 Unity Korea 공식 채널 영상을 함께 보여줍니다.",
   "release": {
@@ -17,18 +17,18 @@
   "videoCount": 2,
   "videos": [
     {
+      "id": "RJfXyvMCvaE",
+      "title": "Unity CLI와 AI로 달라진 게임 개발 | Unity AI Game Jam 하이라이트",
+      "url": "https://www.youtube.com/watch?v=RJfXyvMCvaE",
+      "publishedAt": "2026-12-29T00:57:24.000Z",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/RJfXyvMCvaE/hqdefault.jpg"
+    },
+    {
       "id": "U7pzHBR5PiY",
       "title": "Cave Expedition: SDF 기반으로 게임 전체를 만든 이야기",
       "url": "https://www.youtube.com/watch?v=U7pzHBR5PiY",
       "publishedAt": "2026-12-28T09:41:53.000Z",
       "thumbnailUrl": "https://i2.ytimg.com/vi/U7pzHBR5PiY/hqdefault.jpg"
-    },
-    {
-      "id": "uBa3RsmhYEQ",
-      "title": "[인더스트리 AI 웨비나] 엔지니어 한 명이 AI로 만든 시뮬레이터",
-      "url": "https://www.youtube.com/shorts/uBa3RsmhYEQ",
-      "publishedAt": "2026-12-28T07:55:14.000Z",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/uBa3RsmhYEQ/hqdefault.jpg"
     }
   ],
   "releaseSourceUrl": "https://unity.com/releases/editor/latest",
@@ -45,8 +45,8 @@
     {
       "key": "youtube",
       "source": "Unity Korea YouTube",
-      "ok": false,
-      "error": "HTTP 503"
+      "ok": true,
+      "itemCount": 2
     }
   ]
 }
